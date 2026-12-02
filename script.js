@@ -127,7 +127,6 @@ const translations = {
     kind_edu: "Education",
     srv_ui: "Interface",
     srv_ui_t: "JavaScript · TypeScript · websites",
-    fig_label: "Fig. 01",
     fig_caption: "Exploded view of a fullstack application",
     srv_net: "Communication",
     srv_net_t: "REST API · WebSocket",
