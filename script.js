@@ -480,25 +480,59 @@ if (stage) {
 
 const path = document.querySelector('[data-path]');
 if (path) {
+  const list = path.querySelector('.path-list');
+  const panelBox = path.querySelector('.path-panel');
   const tabs = [...path.querySelectorAll('[role="tab"]')];
   const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+  const accMq = window.matchMedia('(max-width: 920px)');
+  let acc = false;
+  let current = Math.max(0, tabs.findIndex(t => t.classList.contains('active')));
+
+  // index -1 : tout est replié (possible seulement en accordéon)
   const select = (index, focus = false) => {
+    current = index;
     tabs.forEach((tab, i) => {
       const on = i === index;
       tab.classList.toggle('active', on);
-      tab.setAttribute('aria-selected', on);
-      tab.tabIndex = on ? 0 : -1;
+      if (acc) tab.setAttribute('aria-expanded', on);
+      else { tab.setAttribute('aria-selected', on); tab.tabIndex = on ? 0 : -1; }
       panels[i].classList.toggle('active', on);
     });
+    if (index < 0) return;
     if (focus) tabs[index].focus();
-    if (path.querySelector('.path-list').scrollWidth > path.querySelector('.path-list').clientWidth) {
-      tabs[index].scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: prefersReducedMotion ? 'auto' : 'smooth' });
-    }
+    if (acc) tabs[index].scrollIntoView({ block: 'nearest', behavior: prefersReducedMotion ? 'auto' : 'smooth' });
   };
+
+  // Ordinateur : onglets + panneau. Mobile : accordéon, chaque détail s'ouvre sous son étape.
+  const setMode = () => {
+    acc = accMq.matches;
+    path.classList.toggle('is-acc', acc);
+    if (acc) {
+      list.removeAttribute('role'); list.removeAttribute('aria-orientation');
+      tabs.forEach((tab, i) => {
+        tab.removeAttribute('role'); tab.removeAttribute('aria-selected'); tab.tabIndex = 0;
+        panels[i].setAttribute('role', 'region');
+        tab.after(panels[i]);
+      });
+    } else {
+      list.setAttribute('role', 'tablist'); list.setAttribute('aria-orientation', 'vertical');
+      tabs.forEach((tab, i) => {
+        tab.setAttribute('role', 'tab'); tab.removeAttribute('aria-expanded');
+        panels[i].setAttribute('role', 'tabpanel');
+        panelBox.append(panels[i]);
+      });
+      if (current < 0) current = 0;
+    }
+    select(current);
+  };
+  setMode();
+  accMq.addEventListener('change', setMode);
+
   tabs.forEach((tab, i) => {
-    tab.addEventListener('click', () => select(i));
-    if (finePointer) tab.addEventListener('pointerenter', () => select(i));
+    tab.addEventListener('click', () => select(acc && current === i ? -1 : i));
+    if (finePointer) tab.addEventListener('pointerenter', () => { if (!acc) select(i); });
     tab.addEventListener('keydown', e => {
+      if (acc) return;
       const keys = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 };
       if (e.key in keys) select((i + keys[e.key] + tabs.length) % tabs.length, true);
       else if (e.key === 'Home') select(0, true);
