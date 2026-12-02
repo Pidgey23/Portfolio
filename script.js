@@ -7,7 +7,7 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
 const translations = {
   en: {
     meta_title: "Julien Pasque - Junior Fullstack Developer",
-    meta_description: "Portfolio of Julien Pasque, junior fullstack developer specialising in C#, .NET and Java.",
+    meta_description: "Portfolio of Julien Pasque, junior fullstack developer specialising in C#, .NET and Java, and showcase website creator.",
     skip_link: "Skip to content",
     aria_nav: "Main navigation",
     aria_nav_mobile: "Mobile navigation",
@@ -21,19 +21,20 @@ const translations = {
     nav_profil: "About",
     nav_competences: "Skills",
     nav_projets: "Projects",
+    nav_sites: "Websites",
     nav_parcours: "Journey",
     nav_contact: "Contact",
 
     status: "Available now",
     location_short: "Belgium",
-    role: "Junior fullstack developer<br><strong>C# · .NET · Java</strong>",
-    hero_title: "Every project is a puzzle <em>I love to solve.</em>",
+    role: "Junior fullstack developer, from APIs to websites<br><strong>C# · .NET · Java · JavaScript</strong>",
+    hero_title: "Every new technology is <em>a joy to discover.</em>",
     cta_projects: "View my projects",
     cta_cv: "Download my CV",
 
     profil_heading: "Understand the need, <em>then build the solution.</em>",
     profil_text: "Graduated in 2026 with a bachelor's degree in computer science, application development track. During my internship at EVS Broadcast Equipment, I integrated remote control of a new server type into the IPDirector suite in C#/.NET, through a REST API and a WebSocket, within a Scrum team.",
-    profil_text2: "Comfortable with C# and Java, I work across the whole stack: business logic, APIs and system-to-system communication on the server, all the way to the client-side interface. I pick up new stacks quickly and I'm looking for a first fullstack developer role.",
+    profil_text2: "Comfortable with C# and Java, I work across the whole stack: business logic, APIs and system-to-system communication on the server, all the way to the client-side interface. Alongside that, I design polished, fast and accessible showcase websites. I pick up new stacks quickly and I'm looking for a first fullstack developer role.",
     fact_lang: "Languages",
     fact_lang_val: "French (native) · English B2",
     fact_loc: "Based in",
@@ -50,6 +51,8 @@ const translations = {
     sk_web_desc: "Interfaces and communication between client and server.",
     term_rest_api: "REST API",
     term_client_server: "Client-server",
+    term_a11y: "Accessibility (WCAG)",
+    term_seo: "SEO",
     sk_db: "Databases",
     sk_tools: "Tools",
     sk_method: "Methods",
@@ -78,9 +81,73 @@ const translations = {
     see_code: "View code",
     more_github: "All source code on GitHub",
 
+    sites_heading: "Three showcase websites, <em>three worlds</em>.",
+    sites_intro: "Three fictional businesses, treated like real commissions: a brief, a distinct visual identity, a feature that serves the client and a high quality bar. Each site marks one more step in my tooling.",
+    ann_desktop: "Desktop",
+    ann_mobile: "Mobile",
+    evo1: "The basics, no tooling at all: HTML, CSS and JavaScript modules",
+    evo2: "Tooling: multi-page build, partials and images optimised at build time",
+    evo3: "A modern framework: components and schema-validated content",
+    quality_label: "Highlight",
+    visit_site: "Visit the site",
+    fictive: "Fictional client",
+    cursor_visit: "Visit",
+    aria_code_atelier: "L'Atelier Brûlé source code on GitHub",
+    aria_code_batinord: "Bâti'Nord source code on GitHub",
+    aria_code_seve: "Sève source code on GitHub",
+    aria_scores: "Lighthouse scores on desktop",
+    score_perf: "Performance",
+    score_a11y: "Accessibility",
+    score_bp: "Best practices",
+    atelier_kicker: "Bistro &amp; natural wine bar · Bruges",
+    atelier_brief: "Make people want to come, show the current menu and make booking easy, especially on mobile.",
+    atelier_p1: "Menu generated from a JSON file: the owner updates it every month without touching the code",
+    atelier_p2: "Real-time “Open / Closed” badge, computed in Brussels time wherever the visitor is",
+    atelier_p3: "Booking validated in JS: closing days, slots per service, asynchronous submission",
+    atelier_quality: "Performance: AVIF and WebP images in several sizes, map loaded only when needed",
+    batinord_kicker: "Roofing &amp; facades · Tournai",
+    batinord_brief: "Build trust, show real worksites and turn visits into quote requests.",
+    batinord_p1: "4-step quote form with a saved draft and a check that the town is within the service area",
+    batinord_p2: "“Your budget in 30 seconds” estimator: fill in a sentence, get a range computed from a JSON price list",
+    batinord_p3: "Filterable portfolio synced with the URL and a keyboard-friendly before / after slider",
+    batinord_quality: "Conversion and local SEO: six service pages generated from a single file, JSON-LD structured data",
+    seve_kicker: "Health practice · Namur",
+    seve_brief: "Reassure, explain every treatment and book with the right practitioner, for everyone.",
+    seve_p1: "Accessible 5-step booking: practitioners' hours, Belgian public holidays, focus managed at every step",
+    seve_p2: "Markdown content validated by a schema: a missing alt text makes the build fail",
+    seve_p3: "Serverless full-text search and reading settings (text size, spacing, motion)",
+    seve_quality: "WCAG 2.2 AA accessibility: full screen-reader journey, 0 axe errors across all 21 pages",
+
     path_heading: "Experience &amp; <em>education</em>.",
-    path_exp: "Experience",
-    path_edu: "Education",
+    kind_exp: "Experience",
+    acad_role: "Course completion badges · 2 courses",
+    acad_desc: "Two courses completed: “AI Fluency: Framework and foundations” and “Claude Code 101”.",
+    acad_period: "Nov 2026",
+    acad_key: "2 badges earned",
+    kind_edu: "Education",
+    srv_ui: "Interface",
+    srv_ui_t: "JavaScript · TypeScript · websites",
+    fig_label: "Fig. 01",
+    fig_caption: "Exploded view of a fullstack application",
+    srv_net: "Communication",
+    srv_net_t: "REST API · WebSocket",
+    srv_logic: "Business logic",
+    srv_logic_t: "C# · .NET · Java",
+    srv_data: "Data",
+    srv_data_t: "SQL Server · Entity Framework",
+    path_list_label: "Career steps",
+    list_mic: "MIC Hackathon",
+    col_period: "Period",
+    col_type: "Type",
+    col_key: "Highlight",
+    kind_internship: "Internship",
+    key_15w: "15 weeks",
+    key_eco: "Business economics",
+    term_cert: "Certificate",
+    pill_students: "16 students supervised",
+    pill_networks: "Networking",
+    pill_48h: "Prototype in 48 hours",
+    pill_grad: "Graduated in 2026",
     exp1_title: "<a href=\"https://evs.com/\" target=\"_blank\" rel=\"noopener\">EVS Broadcast Equipment</a>, Liège",
     exp1_role: "Development internship · 15 weeks",
     exp1_desc: "Final-year project: .NET implementation of control protocols for EVS Next-Gen servers over remote IP for the IPDirector suite, within an Agile Scrum team.",
@@ -95,14 +162,18 @@ const translations = {
     edu2_role: "Secondary education",
     edu2_desc: "Business economics track.",
     interests_title: "Beyond code",
-    int1: "Sports",
-    int2: "Chess &amp; puzzles",
-    int3: "Video games",
+    int1: "Running",
+    int2: "Basketball (P3 / P1 league)",
+    int3: "League of Legends",
+    int4: "Roblox games I build with AI",
 
     contact_heading: "Let’s build something <em>solid</em>.",
-    contact_text: "Available now for a first fullstack developer role. Feel free to get in touch.",
+    contact_text: "I am looking for a first fullstack developer role. Feel free to get in touch.",
     copy: "Copy",
     cv_short: "CV (PDF)",
+    ft_author: "Author",
+    ft_place: "Location",
+    ft_build: "Built with",
     footer_note: "Static site · HTML, CSS &amp; JavaScript · GitHub Pages",
     to_top: "Back to top ↑"
   }
@@ -221,14 +292,14 @@ document.addEventListener('keydown', e => {
 window.matchMedia('(min-width: 921px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
 
 const topbar = document.querySelector('.topbar');
-const progress = document.querySelector('.scroll-progress span');
+const progress = document.querySelector('.scroll-progress');
 let ticking = false;
 
 function onScroll() {
   const y = window.scrollY;
   const max = document.documentElement.scrollHeight - window.innerHeight;
   topbar.classList.toggle('scrolled', y > 20);
-  progress.style.transform = `scaleX(${max > 0 ? Math.min(y / max, 1) : 0})`;
+  progress.style.setProperty('--p', max > 0 ? Math.min(y / max, 1).toFixed(4) : 0);
   if (window.innerHeight + y >= document.documentElement.scrollHeight - 80) setActiveNav('#contact');
   ticking = false;
 }
@@ -347,6 +418,95 @@ if (log && !prefersReducedMotion) {
     if (log.children.length > 3) log.firstElementChild.remove();
     i++;
   }, 2200);
+}
+
+const stage = document.querySelector('[data-stage]');
+if (stage) {
+  const cases = [...stage.querySelectorAll('[data-site]')];
+  const evoLinks = document.querySelectorAll('[data-evo-step]');
+
+  const setActiveSite = site => {
+    if (stage.dataset.active !== site) stage.dataset.active = site;
+    evoLinks.forEach(link => link.classList.toggle('is-active', link.dataset.evoStep === site));
+  };
+
+  const updateActiveSite = () => {
+    const mid = window.innerHeight / 2;
+    let closest = cases[0], closestDist = Infinity;
+    cases.forEach(c => {
+      const r = c.getBoundingClientRect();
+      const dist = r.top > mid ? r.top - mid : r.bottom < mid ? mid - r.bottom : 0;
+      if (dist < closestDist) { closestDist = dist; closest = c; }
+    });
+    setActiveSite(closest.dataset.site);
+  };
+  let siteTicking = false;
+  window.addEventListener('scroll', () => {
+    if (siteTicking) return;
+    siteTicking = true;
+    requestAnimationFrame(() => { updateActiveSite(); siteTicking = false; });
+  }, { passive: true });
+  window.addEventListener('resize', updateActiveSite);
+  updateActiveSite();
+
+  if ('IntersectionObserver' in window) {
+    if (prefersReducedMotion) {
+      cases.forEach(c => c.classList.add('in'));
+    } else {
+      const caseReveal = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('in');
+          caseReveal.unobserve(entry.target);
+        });
+      }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' });
+      cases.forEach(c => caseReveal.observe(c));
+    }
+  } else {
+    cases.forEach(c => c.classList.add('in'));
+  }
+
+  const badge = document.querySelector('.cursor-badge');
+  if (badge && finePointer && !prefersReducedMotion) {
+    stage.querySelectorAll('.case-media').forEach(media => {
+      media.addEventListener('pointerenter', () => badge.classList.add('show'));
+      media.addEventListener('pointerleave', () => badge.classList.remove('show'));
+      media.addEventListener('pointermove', e => {
+        badge.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
+      });
+    });
+  }
+}
+
+const path = document.querySelector('[data-path]');
+if (path) {
+  const tabs = [...path.querySelectorAll('[role="tab"]')];
+  const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+  const select = (index, focus = false) => {
+    tabs.forEach((tab, i) => {
+      const on = i === index;
+      tab.classList.toggle('active', on);
+      tab.setAttribute('aria-selected', on);
+      tab.tabIndex = on ? 0 : -1;
+      panels[i].classList.toggle('active', on);
+    });
+    if (focus) tabs[index].focus();
+    if (path.querySelector('.path-list').scrollWidth > path.querySelector('.path-list').clientWidth) {
+      tabs[index].scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+    }
+  };
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => select(i));
+    if (finePointer) tab.addEventListener('pointerenter', () => select(i));
+    tab.addEventListener('keydown', e => {
+      const keys = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 };
+      if (e.key in keys) select((i + keys[e.key] + tabs.length) % tabs.length, true);
+      else if (e.key === 'Home') select(0, true);
+      else if (e.key === 'End') select(tabs.length - 1, true);
+      else return;
+      e.preventDefault();
+    });
+  });
 }
 
 const toast = document.querySelector('.toast');
