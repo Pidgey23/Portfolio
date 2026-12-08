@@ -944,38 +944,30 @@ body.menu-open { overflow: hidden; }
 
 /* ---------- Sites vitrine : style « plan technique » (les couleurs --st-* de chaque site restent) ---------- */
 /* ---------- Règle de construction : Vanilla → Vite → Astro ---------- */
-.evo { gap: 0; padding-top: 30px; margin-bottom: clamp(36px, 4.5vw, 60px); }
-.evo::before, .evo::after {
-  content: ''; position: absolute; left: 0; top: 0; height: 10px; pointer-events: none;
-  background:
-    repeating-linear-gradient(90deg, var(--t1) 0 1px, transparent 1px 80px) left top / 100% 8px no-repeat,
-    repeating-linear-gradient(90deg, var(--t2) 0 1px, transparent 1px 8px) left top / 100% 4px no-repeat;
-}
-.evo::before { --t1: var(--rule-strong); --t2: var(--rule); right: 0; border-top: 1px solid var(--rule-strong); }
-.evo::after {
-  --t1: var(--accent); --t2: var(--accent);
-  width: 33.333%; border-top: 1.5px solid var(--accent); margin-top: -.5px;
-  transition: width .9s var(--ease);
-}
-.evo:has(li:nth-child(2) .is-active)::after { width: 66.666%; }
-.evo:has(li:nth-child(3) .is-active)::after { width: 100%; }
+/* Trois segments qui se remplissent : la seule règle graduée reste la barre de progression du haut */
+.evo { gap: 0; margin-bottom: clamp(36px, 4.5vw, 60px); }
 .evo li + li::before { display: none; }
 
 .evo a {
   position: relative;
   grid-template-columns: auto 1fr; gap: 6px 12px;
-  padding: 2px clamp(16px, 2vw, 32px) 4px 18px;
+  padding: 24px clamp(16px, 2vw, 32px) 4px 0;
   border: 0; border-radius: 0; background: none;
 }
-/* Trait de rappel de la règle vers chaque étape */
-.evo a::before {
-  content: ''; position: absolute; left: 0; top: -30px; bottom: 0; width: 1px;
-  background: linear-gradient(var(--rule-strong), var(--rule-strong)) top / 1px 100% no-repeat;
-  transition: background .5s var(--ease);
+.evo a::before, .evo a::after {
+  content: ''; position: absolute; left: 0; right: 16px; top: 0; height: 2px; pointer-events: none;
 }
+.evo a::before { background: var(--rule); }
+.evo a::after {
+  background: var(--accent);
+  transform: scaleX(0); transform-origin: left;
+  transition: transform .8s var(--ease), opacity .4s ease;
+}
+.evo a.is-active::after { transform: scaleX(1); }
+/* Étapes déjà vues : segment plein mais en demi-teinte */
+.evo li:has(~ li a.is-active) a::after { transform: scaleX(1); opacity: .35; }
 .evo a:hover { transform: none; }
 .evo a.is-active { background: none; }
-.evo a.is-active::before { background: linear-gradient(var(--accent-ink), var(--accent-ink)) top / 1px 100% no-repeat; }
 .evo-name { color: var(--text-muted); transition: color .4s ease; }
 .evo a:hover .evo-name, .evo a.is-active .evo-name { color: var(--text); }
 
@@ -1141,21 +1133,14 @@ body.menu-open { overflow: hidden; }
 .pi-name { font-size: 18px; font-weight: 500; letter-spacing: -.02em; line-height: 1.25; }
 .pi-kind { font-size: 11.5px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--text-faint); }
 
+/* Panneau éditorial : pas de carte, un filet vertical prolonge le trait de rappel de la liste */
 .path-panel {
-  --corner-inset: 14px;
-  display: grid; border-radius: 26px; overflow: hidden;
-  padding: clamp(28px, 3.6vw, 48px);
+  position: relative; isolation: isolate;
+  display: grid;
+  padding: 6px 0 10px clamp(28px, 3.4vw, 56px);
+  border-left: 1px solid var(--rule-strong);
 }
-.path-panel.fade-card {
-  background:
-    radial-gradient(70% 90% at 100% 0%, var(--accent-soft), transparent 60%),
-    linear-gradient(180deg, color-mix(in srgb, var(--text) 6%, transparent), transparent 92%);
-}
-[data-theme="light"] .path-panel.fade-card {
-  background:
-    radial-gradient(70% 90% at 100% 0%, var(--accent-soft), transparent 60%),
-    linear-gradient(180deg, rgba(255, 251, 244, .7), rgba(255, 251, 244, .15) 92%);
-}
+.path-item::after { width: calc(var(--path-gap) + 1px); }
 .pd { grid-area: 1 / 1; position: relative; min-width: 0; }
 .js .pd {
   opacity: 0; visibility: hidden; transform: translateY(10px);
@@ -1165,12 +1150,12 @@ body.menu-open { overflow: hidden; }
 .pd:focus-visible { outline-offset: 10px; border-radius: 8px; }
 html:not(.js) .pd + .pd { margin-top: 40px; padding-top: 40px; border-top: 1px solid var(--rule); }
 .pd-year {
-  position: absolute; bottom: -.22em; right: -.04em; z-index: -1;
+  position: absolute; top: -.15em; right: 0; z-index: -1;
   font-family: var(--font-serif); font-style: italic; letter-spacing: -.04em;
-  font-size: clamp(80px, 10vw, 150px); line-height: 1; color: var(--accent-ink); opacity: .14;
+  font-size: clamp(90px, 11vw, 170px); line-height: 1; color: var(--accent-ink); opacity: .12;
   pointer-events: none;
 }
-.pd h3 { max-width: 18ch; font-size: clamp(28px, 3.2vw, 42px); font-weight: 500; letter-spacing: -.035em; line-height: 1.08; }
+.pd h3 { max-width: 16ch; font-size: clamp(32px, 3.8vw, 54px); font-weight: 500; letter-spacing: -.035em; line-height: 1.08; }
 .pd h3 a { border-bottom: 1px solid var(--rule-strong); transition: color .2s, border-color .2s; }
 .pd h3 a:hover { color: var(--accent-ink); border-color: var(--accent-ink); }
 .pd-role { margin: 10px 0 18px; color: var(--accent-ink); font-size: 16px; font-weight: 500; }
@@ -1201,19 +1186,25 @@ html:not(.js) .pd + .pd { margin-top: 40px; padding-top: 40px; border-top: 1px s
 .interest-list .interest-dev { background: color-mix(in srgb, var(--accent) 18%, transparent); }
 
 .section-contact { padding-bottom: clamp(60px, 8vw, 100px); }
+/* Plus de carte : seuls quatre repères d'angle délimitent la zone */
 .contact-card {
-  --corner-inset: clamp(12px, 1.6vw, 20px);
-  position: relative; overflow: hidden;
+  position: relative;
   padding: clamp(36px, 7vw, 88px) clamp(24px, 6vw, 80px);
-  border-radius: clamp(24px, 3vw, 40px);
-  border: 1px solid var(--border-strong);
-  background:
-    radial-gradient(80% 120% at 100% 0%, var(--glow-2), transparent 55%),
-    radial-gradient(80% 120% at 0% 100%, var(--glow-1), transparent 55%),
-    var(--surface);
   text-align: center;
 }
 .contact-marks { position: absolute; inset: 0; pointer-events: none; }
+.contact-marks::before {
+  --corner-inset: 0;
+  background:
+    linear-gradient(var(--t), var(--t)) left top / 22px 1px no-repeat,
+    linear-gradient(var(--t), var(--t)) left top / 1px 22px no-repeat,
+    linear-gradient(var(--t), var(--t)) right top / 22px 1px no-repeat,
+    linear-gradient(var(--t), var(--t)) right top / 1px 22px no-repeat,
+    linear-gradient(var(--t), var(--t)) left bottom / 22px 1px no-repeat,
+    linear-gradient(var(--t), var(--t)) left bottom / 1px 22px no-repeat,
+    linear-gradient(var(--t), var(--t)) right bottom / 22px 1px no-repeat,
+    linear-gradient(var(--t), var(--t)) right bottom / 1px 22px no-repeat;
+}
 .contact-status { margin-bottom: clamp(18px, 2.4vw, 28px); justify-content: center; }
 .contact-title {
   font-size: clamp(38px, 7vw, 92px);
@@ -1335,7 +1326,7 @@ html:not(.js) .pd + .pd { margin-top: 40px; padding-top: 40px; border-top: 1px s
   .path.is-acc .path-item.active::before { bottom: 0; }
   .path.is-acc .pd.active::before { content: ''; position: absolute; left: 0; top: 0; bottom: 18px; width: 2px; border-radius: 2px; background: var(--accent); }
   .path.is-acc .pd h3 { font-size: 22px; }
-  .path.is-acc .pd-year { font-size: 96px; }
+  .path.is-acc .pd-year { top: auto; bottom: -.22em; right: -.04em; font-size: 96px; opacity: .14; }
   @keyframes pdOpen { from { opacity: 0; transform: translateY(-6px); } }
   .pi-name { font-size: 15.5px; white-space: nowrap; }
   .case, .case-flip { grid-template-columns: 1fr; gap: 36px; }
@@ -1368,7 +1359,7 @@ html:not(.js) .pd + .pd { margin-top: 40px; padding-top: 40px; border-top: 1px s
   .tile-code { font-size: 12.5px; }
   .tile-code code { white-space: normal; }
 
-  .path-panel { padding: 26px 22px; border-radius: 22px; }
+  .path-panel { padding: 4px 0 8px 22px; }
   .pd-facts { grid-template-columns: 1fr; margin: 22px 0 20px; }
   .pd-facts div, .pd-facts div + div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 12px 0; border-left: 0; }
   .pd-facts div + div { border-top: 1px solid var(--rule); }
@@ -1465,11 +1456,12 @@ html:not(.js) .pd + .pd { margin-top: 40px; padding-top: 40px; border-top: 1px s
   .case-ann-mob, .case-flip .case-ann-mob { left: auto; right: calc(4% + 24% + 12px); }
 }
 @media (max-width: 640px) {
-  /* La règle devient verticale : les étapes s'empilent */
-  .evo { padding-top: 0; padding-left: 0; gap: 0; }
-  .evo::before, .evo::after { display: none; }
-  .evo a { padding: 12px 0 12px 20px; }
-  .evo a::before { top: 0; bottom: 0; }
+  /* Les segments deviennent verticaux : les étapes s'empilent */
+  .evo { padding-left: 0; gap: 0; }
+  .evo a { padding: 14px 0 14px 22px; }
+  .evo a::before, .evo a::after { top: 8px; bottom: 8px; right: auto; width: 2px; height: auto; }
+  .evo a::after { transform: scaleY(0); transform-origin: top; }
+  .evo a.is-active::after, .evo li:has(~ li a.is-active) a::after { transform: scaleY(1); }
   .case-ann { font-size: 9.5px; }
 }
 @media (max-width: 380px) {
