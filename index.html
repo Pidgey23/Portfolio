@@ -3,35 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title data-i18n="meta_title">Julien Pasque - Développeur fullstack junior</title>
-  <meta name="description" data-i18n-attr="content:meta_description" content="Portfolio de Julien Pasque, développeur fullstack junior spécialisé en C#, .NET et Java, et créateur de sites vitrine.">
-  <meta name="theme-color" content="#13110f">
+  <title data-i18n="meta_title">Julien Pasque · Junior AI-Enabled Full Stack Developer</title>
+  <meta name="description" data-i18n-attr="content:meta_description" content="Portfolio de Julien Pasque, développeur full stack junior. Je conçois et livre des applications web complètes avec des agents IA : je cadre, je relis le code produit, je teste et je déploie.">
+  <meta name="theme-color" content="#0e0d0b">
   <meta name="author" content="Julien Pasque">
   <link rel="canonical" href="https://pidgey23.github.io/Portfolio/">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://pidgey23.github.io/Portfolio/">
   <meta property="og:site_name" content="Julien Pasque">
-  <meta property="og:title" content="Julien Pasque - Développeur fullstack junior">
-  <meta property="og:description" content="Portfolio de Julien Pasque, développeur fullstack junior spécialisé en C#, .NET et Java, et créateur de sites vitrine.">
+  <meta property="og:title" content="Julien Pasque · Junior AI-Enabled Full Stack Developer">
+  <meta property="og:description" content="Je conçois et livre des applications web complètes avec des agents IA : je cadre, je relis le code produit, je teste et je déploie.">
   <meta property="og:locale" content="fr_BE">
   <meta property="og:locale:alternate" content="en_GB">
   <meta name="twitter:card" content="summary">
 
-  <script type="importmap">
-    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
-  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Julien Pasque",
-    "jobTitle": "Développeur fullstack junior",
+    "jobTitle": "Junior AI-Enabled Full Stack Developer",
     "url": "https://pidgey23.github.io/Portfolio/",
     "email": "mailto:pasquejulien3@gmail.com",
     "address": { "@type": "PostalAddress", "addressLocality": "Montigny-le-Tilleul", "addressCountry": "BE" },
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "HEPH Condorcet" },
-    "knowsAbout": ["C#", ".NET", "ASP.NET Core MVC", "Java", "Java EE", "API REST", "WebSocket", "SQL", "JavaScript", "Vite", "Astro", "Accessibilité web"],
+    "knowsAbout": ["Claude Code", "Agentic workflows", "React", "TypeScript", "Tailwind CSS", "PWA", "Supabase", "PostgreSQL", "C#", ".NET", "ASP.NET Core", "Java", "REST API", "WebSocket", "Docker", "GitHub Actions", "Astro", "Vite", "WCAG"],
     "sameAs": ["https://github.com/Pidgey23", "https://www.linkedin.com/in/julien-pasque-bb8b5b320/"]
   }
   </script>
@@ -55,61 +52,54 @@
     })();
   </script>
 
-  <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.svg?v=4" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Instrument+Serif:ital@0;1&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Barlow+Condensed:ital,wght@0,700;1,700&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <a href="#main" class="skip-link" data-i18n="skip_link">Aller au contenu</a>
 
-  <div class="scroll-progress" aria-hidden="true"><span></span></div>
-  <div class="backdrop" aria-hidden="true">
-    <div class="backdrop-grid"></div>
-    <div class="backdrop-glow glow-1"></div>
-    <div class="backdrop-glow glow-2"></div>
-    <div class="backdrop-noise"></div>
-  </div>
+  <header class="header" data-header>
+    <a href="#top" class="brand" aria-label="Julien Pasque, retour en haut" data-i18n-attr="aria-label:aria_brand">Julien Pasque</a>
 
-  <header class="topbar">
     <nav class="nav" aria-label="Navigation principale" data-i18n-attr="aria-label:aria_nav">
-      <a href="#profil" data-i18n="nav_profil">Profil</a>
-      <a href="#competences" data-i18n="nav_competences">Compétences</a>
-      <a href="#projets" data-i18n="nav_projets">Projets</a>
-      <a href="#sites" data-i18n="nav_sites">Sites</a>
-      <a href="#parcours" data-i18n="nav_parcours">Parcours</a>
+      <a href="#projets" data-i18n="nav_projects">Projets</a>
+      <a href="#methode" data-i18n="nav_method">Méthode</a>
+      <a href="#competences" data-i18n="nav_skills">Compétences</a>
+      <a href="#parcours" data-i18n="nav_path">Parcours</a>
       <a href="#contact" data-i18n="nav_contact">Contact</a>
     </nav>
 
-    <div class="topbar-actions">
-      <div class="lang-switch" role="group" aria-label="Choix de la langue" data-i18n-attr="aria-label:aria_lang">
+    <div class="header-tools">
+      <div class="lang" role="group" aria-label="Choix de la langue" data-i18n-attr="aria-label:aria_lang">
         <button type="button" class="lang-btn active" data-lang="fr" aria-pressed="true">FR</button>
+        <span aria-hidden="true">/</span>
         <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
       </div>
-      <button type="button" class="icon-btn theme-toggle" aria-label="Changer de thème" data-i18n-attr="aria-label:aria_theme">
-        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+      <button type="button" class="theme-toggle" aria-label="Changer de thème" data-i18n-attr="aria-label:aria_theme">
+        <span class="theme-swatch" aria-hidden="true"></span>
       </button>
-      <button type="button" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu" data-i18n-attr="aria-label:aria_menu">
-        <span></span><span></span>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu">
+        <span class="menu-label-open" data-i18n="menu_open">Menu</span>
+        <span class="menu-label-close" data-i18n="menu_close">Fermer</span>
       </button>
     </div>
   </header>
 
-  <div class="mobile-menu" id="mobile-menu" hidden>
+  <div class="menu" id="menu" hidden>
     <nav aria-label="Navigation mobile" data-i18n-attr="aria-label:aria_nav_mobile">
-      <a href="#profil" data-i18n="nav_profil">Profil</a>
-      <a href="#competences" data-i18n="nav_competences">Compétences</a>
-      <a href="#projets" data-i18n="nav_projets">Projets</a>
-      <a href="#sites" data-i18n="nav_sites">Sites</a>
-      <a href="#parcours" data-i18n="nav_parcours">Parcours</a>
+      <a href="#projets" data-i18n="nav_projects">Projets</a>
+      <a href="#methode" data-i18n="nav_method">Méthode</a>
+      <a href="#competences" data-i18n="nav_skills">Compétences</a>
+      <a href="#parcours" data-i18n="nav_path">Parcours</a>
       <a href="#contact" data-i18n="nav_contact">Contact</a>
     </nav>
-    <div class="mobile-menu-foot">
+    <div class="menu-foot">
       <a href="mailto:pasquejulien3@gmail.com">pasquejulien3@gmail.com</a>
-      <div class="mm-socials">
+      <div>
         <a href="https://github.com/Pidgey23" target="_blank" rel="noopener">GitHub ↗</a>
         <a href="https://www.linkedin.com/in/julien-pasque-bb8b5b320/" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
@@ -118,754 +108,398 @@
 
   <main id="main" tabindex="-1">
 
-    <section class="hero" id="top">
-      <div class="hero-marks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-      <div class="container hero-grid">
-        <div class="hero-intro reveal">
-          <p class="hero-tagline" data-i18n="hero_title">Chaque nouvelle technologie est <em>un plaisir à découvrir.</em></p>
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-top">
+          <p data-i18n="hero_place">Montigny-le-Tilleul, Belgique</p>
+          <p class="hero-year">Portfolio 2026</p>
         </div>
 
-        <div class="hero-id">
-          <p class="status-pill reveal">
-            <span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-            <span class="status-main" data-i18n="status">Disponible immédiatement</span>
-            <span class="status-sep" aria-hidden="true">·</span>
-            <span data-i18n="location_short">Belgique</span>
-          </p>
+        <h1 class="hero-title" id="hero-title" data-fit>
+          <span class="line"><span class="line-in">Julien</span></span>
+          <span class="line"><span class="line-in">Pasque<span class="accent-dot">.</span></span></span>
+        </h1>
 
-          <h1 class="hero-name reveal">
-            <span class="line">Julien</span>
-            <span class="line">Pasque<span class="dot">.</span></span>
-          </h1>
-
-          <p class="hero-role reveal" data-i18n="role">Développeur fullstack junior, des API aux sites web<br><strong>C# · .NET · Java · JavaScript</strong></p>
-
-          <div class="hero-cta reveal">
-            <a href="#projets" class="btn btn-primary magnetic">
-              <span data-i18n="cta_projects">Voir mes projets</span>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-            <a href="FR-PASQUE-JULIEN-CV.pdf" class="btn btn-ghost magnetic cv-link" download>
-              <span data-i18n="cta_cv">Télécharger mon CV</span>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-            </a>
+        <div class="hero-grid">
+          <p class="hero-role reveal" data-i18n="role">Junior AI-Enabled Full Stack Developer,<span class="muted"> disponible immédiatement.</span></p>
+          <div class="hero-side reveal">
+            <p class="hero-pitch" data-i18n="pitch">Diplômé en 2026 en développement d'applications. Je conçois et livre des applications web complètes avec des agents IA : je cadre, je relis le code produit, je teste et je déploie.</p>
+            <div class="hero-cta">
+              <a href="#projets" class="btn btn-solid">
+                <span data-i18n="cta_projects">Voir les projets</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+              </a>
+              <a href="FR-PASQUE-JULIEN-CV.pdf" class="btn btn-line cv-link" download>
+                <span data-i18n="cta_cv">Télécharger le CV</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+              </a>
+            </div>
           </div>
         </div>
 
-        <div class="hero-visual reveal" aria-hidden="true">
-          <div class="hero-3d" data-hero-3d>
-            <div class="srv-label" data-layer="3"><div class="srv-label-in"><b data-i18n="srv_ui">Interface</b><span data-i18n="srv_ui_t">JavaScript · TypeScript · sites web</span></div></div>
-            <div class="srv-label" data-layer="2"><div class="srv-label-in"><b data-i18n="srv_net">Communication</b><span data-i18n="srv_net_t">API REST · WebSocket</span></div></div>
-            <div class="srv-label" data-layer="1"><div class="srv-label-in"><b data-i18n="srv_logic">Logique métier</b><span data-i18n="srv_logic_t">C# · .NET · Java</span></div></div>
-            <div class="srv-label" data-layer="0"><div class="srv-label-in"><b data-i18n="srv_data">Données</b><span data-i18n="srv_data_t">SQL Server · Entity Framework</span></div></div>
-            <p class="hero-fig"><span data-i18n="fig_caption">Vue éclatée d’une application fullstack</span></p>
-          </div>
-          <div class="system-card spotlight">
-            <div class="window-bar">
-              <span class="wdot"></span><span class="wdot"></span><span class="wdot"></span>
-              <span class="window-title">client ⇄ server</span>
-            </div>
-            <svg class="system-svg" viewBox="0 0 400 260">
-              <defs>
-                <linearGradient id="lineGrad" gradientUnits="userSpaceOnUse" x1="110" y1="0" x2="290" y2="0">
-                  <stop offset="0" class="gs gs-edge"/>
-                  <stop offset=".5" class="gs"/>
-                  <stop offset="1" class="gs gs-edge"/>
-                </linearGradient>
-              </defs>
-              <path id="p-rest" class="link" d="M110 80 C 170 80, 230 80, 290 80"/>
-              <path id="p-ws-a" class="link link-ws" d="M110 180 C 170 180, 230 180, 290 180"/>
-              <circle r="4" class="packet"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#p-rest"/></animateMotion></circle>
-              <circle r="4" class="packet packet-alt"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#p-rest"/></animateMotion></circle>
-              <circle r="3.5" class="packet"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#p-ws-a"/></animateMotion></circle>
-              <circle r="3.5" class="packet packet-alt"><animateMotion dur="1.6s" begin=".5s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#p-ws-a"/></animateMotion></circle>
-              <circle r="3.5" class="packet packet-alt"><animateMotion dur="1.6s" begin="1.1s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#p-ws-a"/></animateMotion></circle>
-              <g class="node">
-                <rect x="20" y="50" width="90" height="160" rx="14"/>
-                <text x="65" y="118" class="node-title">.NET</text>
-                <text x="65" y="138" class="node-sub">client</text>
-                <rect x="40" y="160" width="50" height="6" rx="3" class="bar"/>
-                <rect x="40" y="172" width="34" height="6" rx="3" class="bar"/>
-              </g>
-              <g class="node node-server">
-                <rect x="290" y="50" width="90" height="160" rx="14"/>
-                <rect x="305" y="70" width="60" height="16" rx="4" class="rack"/>
-                <rect x="305" y="92" width="60" height="16" rx="4" class="rack"/>
-                <rect x="305" y="114" width="60" height="16" rx="4" class="rack"/>
-                <circle cx="355" cy="78" r="2.5" class="led"/>
-                <circle cx="355" cy="100" r="2.5" class="led led-2"/>
-                <circle cx="355" cy="122" r="2.5" class="led led-3"/>
-                <text x="335" y="160" class="node-title">server</text>
-                <text x="335" y="180" class="node-sub">remote IP</text>
-              </g>
-              <text x="200" y="66" class="link-label">REST API</text>
-              <text x="200" y="166" class="link-label">WebSocket</text>
-            </svg>
-            <ul class="log" data-log>
-              <li><span class="log-t">→</span> GET <span class="log-k">/status</span> <span class="log-ok">200</span></li>
-              <li><span class="log-t">⇄</span> ws <span class="log-k">connected</span></li>
-              <li><span class="log-t">←</span> event <span class="log-k">activity.update</span></li>
-            </ul>
-          </div>
-          <div class="floating-chip chip-a">C#</div>
-          <div class="floating-chip chip-b">Java</div>
-          <div class="floating-chip chip-c">JavaScript</div>
-        </div>
-      </div>
-
-      <a href="#profil" class="scroll-hint" aria-label="Défiler vers le profil" data-i18n-attr="aria-label:aria_scroll">
-        <span></span>
-      </a>
-    </section>
-
-    <section id="profil" class="section">
-      <div class="container">
-        <header class="section-head reveal">
-          <h2 class="section-title" data-i18n="profil_heading">Comprendre le besoin, <em>puis construire la solution.</em></h2>
-        </header>
-
-        <div class="profil-grid">
-          <div class="profil-text reveal">
-            <p class="lede" data-i18n="profil_text">Diplômé en 2026 d'un bachelier en informatique orienté développement d'applications. Lors de mon stage chez EVS Broadcast Equipment, j'ai intégré en C#/.NET le contrôle à distance d'un nouveau type de serveur dans la suite IPDirector, via une API REST et un WebSocket, au sein d'une équipe Scrum.</p>
-            <p data-i18n="profil_text2">À l'aise en C# et en Java, je travaille sur toute la chaîne : la logique métier, les API et les échanges entre systèmes côté serveur, jusqu'à l'interface côté client. En parallèle, je conçois des sites vitrine soignés, rapides et accessibles. J'apprends vite une nouvelle stack et je recherche un premier poste de développeur fullstack.</p>
-            <ul class="facts corners">
-              <li><span data-i18n="fact_lang">Langues</span><strong data-i18n="fact_lang_val">Français natif · Anglais B2</strong></li>
-              <li><span data-i18n="fact_loc">Basé à</span><strong>Montigny-le-Tilleul, BE</strong></li>
-              <li><span data-i18n="fact_mob">Mobilité</span><strong data-i18n="fact_mob_val">Permis B</strong></li>
-            </ul>
-          </div>
-
-          <div class="stats">
-            <div class="stat spotlight reveal">
-              <p class="stat-num"><span data-count="15">15</span></p>
-              <p class="stat-label" data-i18n="stat1">semaines de stage chez EVS Broadcast Equipment</p>
-            </div>
-            <div class="stat spotlight reveal">
-              <p class="stat-num"><span data-count="16">16</span></p>
-              <p class="stat-label" data-i18n="stat2">étudiants encadrés comme chef de projet</p>
-            </div>
-            <div class="stat spotlight reveal">
-              <p class="stat-num"><span data-count="48">48</span><small>h</small></p>
-              <p class="stat-label" data-i18n="stat3">pour livrer un prototype au hackathon MIC</p>
-            </div>
-            <div class="stat spotlight reveal">
-              <p class="stat-num"><span data-count="3">3</span><small data-i18n="years_short">ans</small></p>
-              <p class="stat-label" data-i18n="stat4">de bachelier en développement d'applications</p>
-            </div>
-          </div>
-        </div>
+        <ul class="facts reveal" aria-label="En bref" data-i18n-attr="aria-label:aria_facts">
+          <li><strong>EVS</strong><span data-i18n="fact_evs">Stage .NET de 15 semaines</span></li>
+          <li><strong>2 PWA</strong><span data-i18n="fact_pwa">En ligne et utilisées chaque jour</span></li>
+          <li><strong>CI</strong><span data-i18n="fact_ci">Tests et déploiement automatisés sur chaque projet</span></li>
+          <li><strong>Claude Academy</strong><span data-i18n="fact_cert">Trois certifications obtenues</span></li>
+        </ul>
       </div>
     </section>
 
-    <section id="competences" class="section">
-      <div class="container">
-        <header class="section-head reveal">
-          <h2 class="section-title" data-i18n="skills_heading">Du back au front, <em>une stack maîtrisée</em>.</h2>
-        </header>
-
-        <div class="bento">
-          <article class="tile fade-card tile-backend spotlight reveal">
-            <div class="tile-head">
-              <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></span>
-              <h3>Backend</h3>
-              <span class="layer"><span class="layer-stack" aria-hidden="true"><i></i><i></i><i class="on"></i><i></i></span><span class="layer-t"><span data-i18n="srv_logic">Logique métier</span></span></span>
-            </div>
-            <p class="tile-desc" data-i18n="sk_backend_desc">La logique métier, les API et tout ce qui tourne côté serveur.</p>
-            <ul class="chips">
-              <li class="chip chip-strong">C#</li>
-              <li class="chip chip-strong">.NET</li>
-              <li class="chip chip-strong">ASP.NET Core MVC</li>
-              <li class="chip chip-strong">Java</li>
-              <li class="chip">Java EE</li>
-              <li class="chip">Swing</li>
-              <li class="chip">Python</li>
-              <li class="chip">C</li>
-            </ul>
-            <div class="tile-code" aria-hidden="true">
-              <code><span class="c-k">public async</span> <span class="c-t">Task</span> <span class="c-f">Connect</span>() {<br>&nbsp;&nbsp;<span class="c-k">await</span> socket.<span class="c-f">ConnectAsync</span>(uri, ct);<br>}</code>
-            </div>
-          </article>
-
-          <article class="tile fade-card tile-web spotlight reveal">
-            <div class="tile-head">
-              <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
-              <h3>Web</h3>
-              <span class="layer"><span class="layer-stack" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i></span><span class="layer-t"><span data-i18n="srv_ui">Interface</span> · <span data-i18n="srv_net">Communication</span></span></span>
-            </div>
-            <p class="tile-desc" data-i18n="sk_web_desc">Les interfaces et la communication entre le client et le serveur.</p>
-            <ul class="chips">
-              <li class="chip chip-strong" data-i18n="term_rest_api">API REST</li>
-              <li class="chip chip-strong">WebSocket</li>
-              <li class="chip">HTML</li>
-              <li class="chip">CSS</li>
-              <li class="chip">JavaScript</li>
-              <li class="chip">Vite</li>
-              <li class="chip">Astro</li>
-              <li class="chip" data-i18n="term_a11y">Accessibilité (WCAG)</li>
-              <li class="chip" data-i18n="term_seo">SEO</li>
-              <li class="chip">JSP</li>
-            </ul>
-            <div class="tile-code" aria-hidden="true">
-              <code><span class="c-k">const</span> res = <span class="c-k">await</span> <span class="c-f">fetch</span>(<span class="c-t">'/api/orders'</span>);<br><span class="c-f">render</span>(<span class="c-k">await</span> res.<span class="c-f">json</span>());</code>
-            </div>
-          </article>
-
-          <article class="tile fade-card tile-db spotlight reveal">
-            <div class="tile-head">
-              <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span>
-              <h3 data-i18n="sk_db">Bases de données</h3>
-              <span class="layer"><span class="layer-stack" aria-hidden="true"><i></i><i></i><i></i><i class="on"></i></span><span class="layer-t"><span data-i18n="srv_data">Données</span></span></span>
-            </div>
-            <ul class="chips">
-              <li class="chip chip-strong">SQL</li>
-              <li class="chip">PL/SQL</li>
-            </ul>
-          </article>
-
-          <article class="tile fade-card tile-tools spotlight reveal">
-            <div class="tile-head">
-              <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="9" r="2.5"/><path d="M6 8.5v7M18 11.5c0 3-4 3.5-9.6 5.6"/></svg></span>
-              <h3 data-i18n="sk_tools">Outils</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip chip-strong">Git (Gitflow)</li>
-              <li class="chip">GitHub</li>
-              <li class="chip">Bitbucket</li>
-              <li class="chip">Visual Studio</li>
-              <li class="chip">Jira</li>
-              <li class="chip">Confluence</li>
-            </ul>
-          </article>
-
-          <article class="tile fade-card tile-method spotlight reveal">
-            <div class="tile-head">
-              <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg></span>
-              <h3 data-i18n="sk_method">Méthodes</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip chip-strong">Agile Scrum</li>
-              <li class="chip">UML</li>
-            </ul>
-          </article>
-
-          <article class="tile fade-card tile-soft spotlight reveal">
-            <div class="tile-head">
-              <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14.5c2.4 0 4 1.6 4.5 4.5"/></svg></span>
-              <h3 data-i18n="sk_soft">Savoir-être</h3>
-            </div>
-            <ul class="chips">
-              <li class="chip" data-i18n="soft1">Travail en équipe</li>
-              <li class="chip" data-i18n="soft2">Adaptabilité</li>
-              <li class="chip" data-i18n="soft3">Gestion des priorités</li>
-              <li class="chip" data-i18n="soft4">Veille technologique</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="projets" class="section">
-      <div class="container">
-        <header class="section-head reveal">
-          <h2 class="section-title" data-i18n="projects_heading">Du protocole serveur <em>à l’application complète</em>.</h2>
+    <!-- Projets -->
+    <section class="section" id="projets" aria-labelledby="projects-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <h2 class="sec-title" id="projects-title" data-i18n="projects_title">Des applications qu'on utilise vraiment.</h2>
+          <p class="sec-intro" data-i18n="projects_intro">Deux PWA en usage quotidien, trois sites vitrine et deux jeux publiés. Chaque fois, l'agent écrit le code et je garde la main sur le cadrage, la relecture et la qualité.</p>
         </header>
 
         <div class="projects">
 
-          <article class="project project-featured reveal">
-            <div class="project-visual corners visual-evs" data-model="evs" aria-hidden="true">
-              <svg viewBox="0 0 480 300">
-                <g class="v-wave">
-                  <path d="M0 230 Q 60 200 120 230 T 240 230 T 360 230 T 480 230"/>
-                  <path d="M0 250 Q 60 220 120 250 T 240 250 T 360 250 T 480 250"/>
-                </g>
-                <g class="v-rack">
-                  <rect x="300" y="40" width="140" height="170" rx="12"/>
-                  <rect x="316" y="58" width="108" height="24" rx="5" class="v-unit"/>
-                  <rect x="316" y="90" width="108" height="24" rx="5" class="v-unit"/>
-                  <rect x="316" y="122" width="108" height="24" rx="5" class="v-unit"/>
-                  <rect x="316" y="154" width="108" height="24" rx="5" class="v-unit"/>
-                  <circle cx="408" cy="70" r="3.5" class="led"/>
-                  <circle cx="408" cy="102" r="3.5" class="led led-2"/>
-                  <circle cx="408" cy="134" r="3.5" class="led led-3"/>
-                  <circle cx="408" cy="166" r="3.5" class="led"/>
-                </g>
-                <g class="v-screen">
-                  <rect x="40" y="56" width="200" height="130" rx="12"/>
-                  <rect x="56" y="74" width="80" height="48" rx="6" class="v-thumb"/>
-                  <rect x="144" y="74" width="80" height="48" rx="6" class="v-thumb v-thumb-live"/>
-                  <rect x="56" y="134" width="168" height="8" rx="4" class="v-line"/>
-                  <rect x="56" y="150" width="110" height="8" rx="4" class="v-line"/>
-                  <circle cx="214" cy="84" r="4" class="v-rec"/>
-                </g>
-                <path class="v-link" d="M240 120 C 270 120, 275 110, 300 110"/>
-                <circle r="4" class="packet"><animateMotion dur="1.8s" repeatCount="indefinite" path="M240 120 C 270 120, 275 110, 300 110"/></circle>
-              </svg>
-              <span class="project-badge" data-i18n="proj1_badge">TFE · 2026</span>
+          <article class="project reveal" id="visualise">
+            <div class="project-media media-visualise">
+              <div class="phone"><img src="assets/apps/visualise-statut.webp" width="438" height="927" alt="Écran Statut de Visualise : avatar, niveau, barre d'XP et radar des cinq statistiques" data-i18n-attr="alt:alt_visualise" loading="lazy" decoding="async"></div>
+              <span class="media-chip" data-i18n="wip">En cours de développement</span>
             </div>
             <div class="project-body">
-              <p class="project-meta" data-i18n="proj1_meta"><a href="https://evs.com/" target="_blank" rel="noopener">EVS Broadcast Equipment</a> · Stage de 15 semaines</p>
-              <h3 data-i18n="proj1_title">Intégration serveur dans la suite IPDirector</h3>
-              <p data-i18n="proj1_desc">Implémentation en .NET des protocoles de contrôle des serveurs Next-Gen EVS en remote IP. Intégration de la gestion distante d'un nouveau type de serveur dans la suite IPDirector, avec consommation d'une API REST et d'un WebSocket pour le contrôle et le suivi d'activité du serveur.</p>
-              <ul class="project-points">
-                <li data-i18n="proj1_p1">De la conception d'un POC à son intégration</li>
-                <li data-i18n="proj1_p2">Équipe Agile Scrum, Jira, Confluence, Bitbucket</li>
+              <p class="label" data-i18n="vis_kicker">RPG sportif · PWA</p>
+              <h3 class="project-title">Visualise</h3>
+              <p class="project-lede" data-i18n="vis_lede">Un RPG dont tu es le héros : les stats du personnage progressent avec tes vraies séances de salle, de vélo, de natation et de course.</p>
+              <ul class="points">
+                <li data-i18n="vis_p1">Le serveur fait foi : XP, niveaux et quêtes calculés uniquement par des Edge Functions, le client est en lecture seule</li>
+                <li data-i18n="vis_p2">Mode hors ligne (Workbox, IndexedDB) et notifications Web Push</li>
+                <li data-i18n="vis_p3">Supabase : Postgres avec RLS, Auth, Edge Functions et tâches planifiées pg_cron</li>
+                <li data-i18n="vis_p4">Supabase local sous Docker, 60 tests pgTAP, Vitest et CI GitHub Actions</li>
               </ul>
-              <div class="tags">
-                <span class="tag">C#</span><span class="tag">.NET</span><span class="tag" data-i18n="term_rest_api">API REST</span><span class="tag">WebSocket</span><span class="tag">Entity Framework</span><span class="tag">SQL Server (SSMS)</span><span class="tag">WPF</span>
-              </div>
+              <ul class="tags"><li>React 19</li><li>TypeScript</li><li>Tailwind</li><li>TanStack Query</li><li>Supabase</li><li>Docker</li><li>Cloudflare</li></ul>
+              <p class="note" data-i18n="vis_note">Code privé · utilisée par des proches</p>
             </div>
           </article>
 
-          <article class="project reveal">
-            <div class="project-visual corners visual-shop" data-model="shop" aria-hidden="true">
-              <svg viewBox="0 0 480 300">
-                <g class="v-browser">
-                  <rect x="40" y="30" width="400" height="240" rx="14"/>
-                  <path d="M40 62 H440" class="v-sep"/>
-                  <circle cx="60" cy="46" r="4" class="v-dot"/><circle cx="74" cy="46" r="4" class="v-dot"/><circle cx="88" cy="46" r="4" class="v-dot"/>
-                  <rect x="120" y="39" width="200" height="14" rx="7" class="v-url"/>
-                </g>
-                <g class="v-products">
-                  <rect x="64" y="84" width="100" height="120" rx="10"/>
-                  <rect x="190" y="84" width="100" height="120" rx="10"/>
-                  <rect x="64" y="84" width="100" height="64" rx="10" class="v-img"/>
-                  <rect x="190" y="84" width="100" height="64" rx="10" class="v-img v-img-2"/>
-                  <rect x="76" y="162" width="60" height="7" rx="3.5" class="v-line"/>
-                  <rect x="202" y="162" width="70" height="7" rx="3.5" class="v-line"/>
-                  <rect x="76" y="180" width="38" height="12" rx="6" class="v-btn"/>
-                  <rect x="202" y="180" width="38" height="12" rx="6" class="v-btn"/>
-                </g>
-                <g class="v-pin">
-                  <rect x="316" y="84" width="100" height="160" rx="10"/>
-                  <path d="M366 112c-11 0-19 8-19 18 0 14 19 32 19 32s19-18 19-32c0-10-8-18-19-18Z" class="v-pin-shape"/>
-                  <circle cx="366" cy="130" r="6" class="v-pin-hole"/>
-                  <rect x="332" y="186" width="68" height="7" rx="3.5" class="v-line"/>
-                  <rect x="332" y="204" width="68" height="18" rx="9" class="v-btn v-btn-accent"/>
-                </g>
-              </svg>
+          <article class="project project-flip reveal" id="togeda">
+            <div class="project-media media-togeda">
+              <div class="phone phone-back"><img src="assets/apps/togeda-activite.webp" width="425" height="906" alt="Togeda : formulaire de nouvelle activité, pour moi ou pour nous deux" data-i18n-attr="alt:alt_togeda2" loading="lazy" decoding="async"></div>
+              <div class="phone"><img src="assets/apps/togeda-mois.webp" width="444" height="901" alt="Togeda : vue mensuelle du calendrier partagé, chaque activité à la couleur de son auteur" data-i18n-attr="alt:alt_togeda1" loading="lazy" decoding="async"></div>
+              <span class="media-chip" data-i18n="daily">Usage quotidien</span>
             </div>
             <div class="project-body">
-              <p class="project-meta" data-i18n="proj2_meta">Projet scolaire · Web</p>
-              <h3 data-i18n="proj2_title">EasyShop</h3>
-              <p data-i18n="proj2_desc">Application web de commande et de retrait en point de collecte, développée en ASP.NET Core MVC : gestion des produits, des commandes et des utilisateurs, du front à la base de données.</p>
-              <div class="tags"><span class="tag">ASP.NET Core MVC</span><span class="tag">C#</span><span class="tag">SQL</span></div>
-              <a href="https://github.com/Pidgey23/EasyShop" target="_blank" rel="noopener" class="project-link" aria-label="Code source d'EasyShop sur GitHub" data-i18n-attr="aria-label:aria_code_proj2">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-                <span data-i18n="see_code">Voir le code</span>
-                <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-              </a>
+              <p class="label" data-i18n="tog_kicker">Agenda partagé · PWA</p>
+              <h3 class="project-title">Togeda</h3>
+              <p class="project-lede" data-i18n="tog_lede">Un agenda et des pense-bêtes partagés à deux, pensés d'abord pour le mobile. Chaque personne a sa couleur et sa photo sur les activités qu'elle planifie.</p>
+              <ul class="points">
+                <li data-i18n="tog_p1">Synchronisation en direct entre les deux comptes avec Supabase Realtime</li>
+                <li data-i18n="tog_p2">Connexion par lien magique et code à 6 chiffres, pour que l'app installée sur iPhone fonctionne</li>
+                <li data-i18n="tog_p3">Notifications push envoyées par une Edge Function, monorepo pnpm, tests Vitest et CI</li>
+              </ul>
+              <ul class="tags"><li>React</li><li>TypeScript</li><li>Tailwind</li><li>Supabase</li><li>PWA</li><li>Vercel</li></ul>
+              <p class="note" data-i18n="tog_note">Code privé · déployée sur Vercel</p>
             </div>
           </article>
 
-          <article class="project reveal">
-            <div class="project-visual corners visual-bike" data-model="bike" aria-hidden="true">
-              <svg viewBox="0 0 480 300">
-                <g class="v-window">
-                  <rect x="40" y="30" width="400" height="240" rx="10"/>
-                  <rect x="40" y="30" width="400" height="30" rx="10" class="v-titlebar"/>
-                  <rect x="56" y="41" width="90" height="8" rx="4" class="v-line"/>
-                </g>
-                <g class="v-table">
-                  <rect x="60" y="80" width="240" height="22" rx="4" class="v-th"/>
-                  <rect x="60" y="110" width="240" height="18" rx="4"/>
-                  <rect x="60" y="136" width="240" height="18" rx="4" class="v-row-hi"/>
-                  <rect x="60" y="162" width="240" height="18" rx="4"/>
-                  <rect x="60" y="188" width="240" height="18" rx="4"/>
-                  <rect x="60" y="214" width="240" height="18" rx="4"/>
-                </g>
-                <g class="v-bike" transform="translate(318 120)">
-                  <circle cx="22" cy="70" r="22"/>
-                  <circle cx="86" cy="70" r="22"/>
-                  <path d="M22 70 L44 30 L72 30 L86 70 M44 30 L56 70 L72 30 M40 20h12M70 22l6-6h10"/>
-                </g>
-              </svg>
+          <article class="project project-wide reveal" id="sites">
+            <div class="project-body project-body-wide">
+              <p class="label" data-i18n="sites_kicker">Sites vitrine · clients fictifs</p>
+              <h3 class="project-title" data-i18n="sites_title">Trois sites, trois univers</h3>
+              <p class="project-lede" data-i18n="sites_lede">Un bistrot, une entreprise de toiture et un cabinet de santé, traités comme de vraies commandes. Chaque site ajoute une marche à l'outillage : JavaScript natif, puis Vite, puis Astro.</p>
             </div>
+
+            <ul class="sites">
+              <li class="site">
+                <a class="site-shot" href="https://pidgey23.github.io/atelier-brule/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="assets/sites/atelier-desktop.webp" width="1440" height="4500" alt="" loading="lazy" decoding="async">
+                </a>
+                <div class="site-body">
+                  <p class="label">JavaScript natif</p>
+                  <h4 class="site-title">L'Atelier Brûlé</h4>
+                  <p class="site-kicker" data-i18n="atelier_kicker">Bistrot et cave à vins · Bruges</p>
+                  <p class="site-text" data-i18n="atelier_text">Carte du mois chargée depuis un JSON, badge « ouvert / fermé » à l'heure de Bruxelles et réservation validée en JavaScript.</p>
+                  <p class="site-links">
+                    <a href="https://pidgey23.github.io/atelier-brule/" target="_blank" rel="noopener"><span data-i18n="visit">Visiter</span> ↗</a>
+                    <a href="https://github.com/Pidgey23/atelier-brule" target="_blank" rel="noopener"><span data-i18n="code">Code</span> ↗</a>
+                  </p>
+                </div>
+              </li>
+              <li class="site">
+                <a class="site-shot" href="https://pidgey23.github.io/Batinord/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="assets/sites/batinord-desktop.webp" width="1440" height="4500" alt="" loading="lazy" decoding="async">
+                </a>
+                <div class="site-body">
+                  <p class="label">Vite</p>
+                  <h4 class="site-title">Bâti'Nord</h4>
+                  <p class="site-kicker" data-i18n="batinord_kicker">Toitures et façades · Tournai</p>
+                  <p class="site-text" data-i18n="batinord_text">Devis en 4 étapes avec brouillon sauvegardé, estimateur de budget et six pages services générées depuis un seul fichier.</p>
+                  <p class="site-links">
+                    <a href="https://pidgey23.github.io/Batinord/" target="_blank" rel="noopener"><span data-i18n="visit">Visiter</span> ↗</a>
+                    <a href="https://github.com/Pidgey23/Batinord" target="_blank" rel="noopener"><span data-i18n="code">Code</span> ↗</a>
+                  </p>
+                </div>
+              </li>
+              <li class="site">
+                <a class="site-shot" href="https://pidgey23.github.io/Seve/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                  <img src="assets/sites/seve-desktop.webp" width="1440" height="4264" alt="" loading="lazy" decoding="async">
+                </a>
+                <div class="site-body">
+                  <p class="label">Astro</p>
+                  <h4 class="site-title">Sève</h4>
+                  <p class="site-kicker" data-i18n="seve_kicker">Cabinet de santé · Namur</p>
+                  <p class="site-text" data-i18n="seve_text">Rendez-vous accessible en 5 étapes, contenu validé par un schéma et recherche sans serveur. 100/100 Lighthouse et WCAG 2.2 AA.</p>
+                  <p class="site-links">
+                    <a href="https://pidgey23.github.io/Seve/" target="_blank" rel="noopener"><span data-i18n="visit">Visiter</span> ↗</a>
+                    <a href="https://github.com/Pidgey23/Seve" target="_blank" rel="noopener"><span data-i18n="code">Code</span> ↗</a>
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <article class="project project-games reveal" id="roblox">
             <div class="project-body">
-              <p class="project-meta" data-i18n="proj3_meta">Projet scolaire · Desktop</p>
-              <h3 data-i18n="proj3_title">Gestion d'un club cycliste</h3>
-              <p data-i18n="proj3_desc">Application desktop pour la numérisation et la gestion administrative d'un club de vélo : membres, cotisations et suivi, avec une interface construite sous WindowBuilder.</p>
-              <div class="tags"><span class="tag">Java</span><span class="tag">Swing</span><span class="tag">WindowBuilder</span></div>
-              <a href="https://github.com/Pidgey23/PasqueClubVelo" target="_blank" rel="noopener" class="project-link" aria-label="Code source du projet club cycliste sur GitHub" data-i18n-attr="aria-label:aria_code_proj3">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-                <span data-i18n="see_code">Voir le code</span>
-                <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-              </a>
+              <p class="label" data-i18n="rbx_kicker">Jeux Roblox · publiés et monétisés</p>
+              <h3 class="project-title" data-i18n="rbx_title">Deux jeux, du code au modèle 3D</h3>
+              <p class="project-lede" data-i18n="rbx_lede">Code et modèles 3D produits par Claude, retouchés dans Blender piloté par l'agent. Deux jeux en ligne, ouverts au public et monétisés.</p>
+              <ul class="tags"><li>Claude Code</li><li>Roblox Studio</li><li>Blender</li></ul>
             </div>
+            <ul class="games">
+              <li>
+                <a class="game" href="https://www.roblox.com/games/72414151105153/Island-Catchers" target="_blank" rel="noopener">
+                  <span class="game-name">Island Catchers</span>
+                  <span class="game-cta"><span data-i18n="play">Jouer sur Roblox</span> ↗</span>
+                </a>
+              </li>
+              <li>
+                <a class="game" href="https://www.roblox.com/games/70806064313926/Throw-Baits-For-Monsters" target="_blank" rel="noopener">
+                  <span class="game-name">Throw Baits For Monsters</span>
+                  <span class="game-cta"><span data-i18n="play">Jouer sur Roblox</span> ↗</span>
+                </a>
+              </li>
+            </ul>
           </article>
-
-          <article class="project reveal">
-            <div class="project-visual corners visual-gift" data-model="gift" aria-hidden="true">
-              <svg viewBox="0 0 480 300">
-                <g class="v-list">
-                  <rect x="40" y="40" width="230" height="220" rx="14"/>
-                  <g class="v-item"><rect x="60" y="70" width="18" height="18" rx="5" class="v-check on"/><rect x="90" y="75" width="120" height="8" rx="4" class="v-line"/></g>
-                  <g class="v-item"><rect x="60" y="110" width="18" height="18" rx="5" class="v-check on"/><rect x="90" y="115" width="90" height="8" rx="4" class="v-line"/></g>
-                  <g class="v-item"><rect x="60" y="150" width="18" height="18" rx="5" class="v-check"/><rect x="90" y="155" width="140" height="8" rx="4" class="v-line"/></g>
-                  <g class="v-item"><rect x="60" y="190" width="18" height="18" rx="5" class="v-check"/><rect x="90" y="195" width="100" height="8" rx="4" class="v-line"/></g>
-                </g>
-                <g class="v-gift-float"><g class="v-gift" transform="translate(300 90)">
-                  <rect x="0" y="50" width="130" height="100" rx="10"/>
-                  <rect x="-8" y="28" width="146" height="30" rx="8" class="v-lid"/>
-                  <rect x="58" y="28" width="14" height="122" class="v-ribbon"/>
-                  <path d="M65 28c-10-26-40-26-36-6 3 12 26 6 36 6Zm0 0c10-26 40-26 36-6-3 12-26 6-36 6Z" class="v-bow"/></g>
-                </g>
-              </svg>
-            </div>
-            <div class="project-body">
-              <p class="project-meta" data-i18n="proj4_meta">Projet scolaire · Web</p>
-              <h3 data-i18n="proj4_title">Liste de cadeaux en JEE</h3>
-              <p data-i18n="proj4_desc">Application web complète en architecture client-serveur pour créer et gérer des listes de cadeaux, avec une interface développée en JSP côté client.</p>
-              <div class="tags"><span class="tag">Java EE</span><span class="tag">JSP</span><span class="tag" data-i18n="term_client_server">Client-serveur</span></div>
-            </div>
-          </article>
-
         </div>
 
-        <a href="https://github.com/Pidgey23" target="_blank" rel="noopener" class="more-link reveal">
-          <span data-i18n="more_github">Tout le code source sur GitHub</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-        </a>
-      </div>
-    </section>
-
-    <section id="sites" class="section section-sites">
-      <div class="container">
-        <header class="section-head sites-head reveal">
-          <h2 class="section-title" data-i18n="sites_heading">Trois sites vitrine, <em>trois univers</em>.</h2>
-          <p class="sites-intro" data-i18n="sites_intro">Trois commerces fictifs, traités comme de vraies commandes : un brief, une identité visuelle propre, une fonctionnalité qui sert le client et une exigence de qualité. Chaque site marque une étape de plus dans mon outillage.</p>
-        </header>
-
-        <ol class="evo reveal" data-evo>
-          <li><a href="#site-atelier" data-evo-step="atelier">
-            <span class="evo-stack" aria-hidden="true"><i></i><i></i><i class="f"></i></span>
-            <strong class="evo-name">Vanilla</strong>
-            <span class="evo-desc" data-i18n="evo1">Les bases, sans aucun outil : HTML, CSS et modules JavaScript</span>
-          </a></li>
-          <li><a href="#site-batinord" data-evo-step="batinord">
-            <span class="evo-stack" aria-hidden="true"><i></i><i class="f"></i><i class="f"></i></span>
-            <strong class="evo-name">Vite</strong>
-            <span class="evo-desc" data-i18n="evo2">L'outillage : multi-pages, partiels et images optimisées au build</span>
-          </a></li>
-          <li><a href="#site-seve" data-evo-step="seve">
-            <span class="evo-stack" aria-hidden="true"><i class="f"></i><i class="f"></i><i class="f"></i></span>
-            <strong class="evo-name">Astro</strong>
-            <span class="evo-desc" data-i18n="evo3">Un framework moderne : composants et contenu validé par un schéma</span>
-          </a></li>
-        </ol>
-
-        <div class="stage" data-stage data-active="atelier">
-
-          <article class="case" id="site-atelier" data-site="atelier">
-            <a class="case-media" href="https://pidgey23.github.io/atelier-brule/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-              <div class="shot">
-                <div class="shot-bar"><span></span><span></span><span></span><em>pidgey23.github.io/atelier-brule</em></div>
-                <div class="shot-screen"><img src="assets/sites/atelier-desktop.webp" width="1440" height="4500" alt="" loading="lazy" decoding="async"></div>
-              </div>
-              <div class="phone"><img src="assets/sites/atelier-mobile.webp" width="780" height="1688" alt="" loading="lazy" decoding="async"></div>
-              <span class="case-ann case-ann-desk" data-i18n="ann_desktop">Ordinateur</span><span class="case-ann case-ann-mob" data-i18n="ann_mobile">Mobile</span>
-            </a>
-            <div class="case-body">
-              <p class="case-kicker"><span data-i18n="atelier_kicker">Bistrot &amp; cave à vins · Bruges</span></p>
-              <h3 class="case-title">L'Atelier <em>Brûlé</em></h3>
-              <p class="case-brief" data-i18n="atelier_brief">Donner envie de venir, montrer la carte du moment et faciliter la réservation, surtout sur mobile.</p>
-              <ul class="case-points">
-                <li data-i18n="atelier_p1">Carte générée depuis un fichier JSON : le restaurateur la change chaque mois sans toucher au code</li>
-                <li data-i18n="atelier_p2">Badge « Ouvert / Fermé » en temps réel, calculé à l'heure de Bruxelles quel que soit le pays du visiteur</li>
-                <li data-i18n="atelier_p3">Réservation validée en JS : jours de fermeture, créneaux par service, envoi asynchrone</li>
-              </ul>
-              <p class="case-quality"><span data-i18n="quality_label">Point fort</span><strong data-i18n="atelier_quality">Performance : images AVIF et WebP en plusieurs tailles, carte chargée seulement quand elle sert</strong></p>
-              <div class="case-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Leaflet</span><span>Formspree</span></div>
-              <div class="case-actions">
-                <a class="case-visit" href="https://pidgey23.github.io/atelier-brule/" target="_blank" rel="noopener">
-                  <span data-i18n="visit_site">Visiter le site</span>
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-                </a>
-                <a class="case-code" href="https://github.com/Pidgey23/atelier-brule" target="_blank" rel="noopener" aria-label="Code source de L'Atelier Brûlé sur GitHub" data-i18n-attr="aria-label:aria_code_atelier">
-                  <span data-i18n="see_code">Voir le code</span>
-                </a>
-                <span class="case-badge" data-i18n="fictive">Client fictif</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="case case-flip" id="site-batinord" data-site="batinord">
-            <a class="case-media" href="https://pidgey23.github.io/Batinord/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-              <div class="shot">
-                <div class="shot-bar"><span></span><span></span><span></span><em>pidgey23.github.io/Batinord</em></div>
-                <div class="shot-screen"><img src="assets/sites/batinord-desktop.webp" width="1440" height="4500" alt="" loading="lazy" decoding="async"></div>
-              </div>
-              <div class="phone"><img src="assets/sites/batinord-mobile.webp" width="780" height="1688" alt="" loading="lazy" decoding="async"></div>
-              <span class="case-ann case-ann-desk" data-i18n="ann_desktop">Ordinateur</span><span class="case-ann case-ann-mob" data-i18n="ann_mobile">Mobile</span>
-            </a>
-            <div class="case-body">
-              <p class="case-kicker"><span data-i18n="batinord_kicker">Toitures &amp; façades · Tournai</span></p>
-              <h3 class="case-title">Bâti'<em>Nord</em></h3>
-              <p class="case-brief" data-i18n="batinord_brief">Inspirer confiance, montrer des chantiers réels et transformer la visite en demande de devis.</p>
-              <ul class="case-points">
-                <li data-i18n="batinord_p1">Devis en 4 étapes avec brouillon sauvegardé et vérification de la commune dans la zone d'intervention</li>
-                <li data-i18n="batinord_p2">Estimateur « votre budget en 30 secondes » : une phrase à compléter, une fourchette calculée depuis un JSON de tarifs</li>
-                <li data-i18n="batinord_p3">Réalisations filtrables synchronisées avec l'URL et slider avant / après utilisable au clavier</li>
-              </ul>
-              <p class="case-quality"><span data-i18n="quality_label">Point fort</span><strong data-i18n="batinord_quality">Conversion et SEO local : six pages services générées depuis un seul fichier, données structurées JSON-LD</strong></p>
-              <div class="case-tags"><span>Vite</span><span>Handlebars</span><span>JavaScript</span><span>sharp</span><span>Leaflet</span></div>
-              <div class="case-actions">
-                <a class="case-visit" href="https://pidgey23.github.io/Batinord/" target="_blank" rel="noopener">
-                  <span data-i18n="visit_site">Visiter le site</span>
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-                </a>
-                <a class="case-code" href="https://github.com/Pidgey23/Batinord" target="_blank" rel="noopener" aria-label="Code source de Bâti'Nord sur GitHub" data-i18n-attr="aria-label:aria_code_batinord">
-                  <span data-i18n="see_code">Voir le code</span>
-                </a>
-                <span class="case-badge" data-i18n="fictive">Client fictif</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="case" id="site-seve" data-site="seve">
-            <a class="case-media" href="https://pidgey23.github.io/Seve/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-              <div class="shot">
-                <div class="shot-bar"><span></span><span></span><span></span><em>pidgey23.github.io/Seve</em></div>
-                <div class="shot-screen"><img src="assets/sites/seve-desktop.webp" width="1440" height="4264" alt="" loading="lazy" decoding="async"></div>
-              </div>
-              <div class="phone"><img src="assets/sites/seve-mobile.webp" width="780" height="1688" alt="" loading="lazy" decoding="async"></div>
-              <span class="case-ann case-ann-desk" data-i18n="ann_desktop">Ordinateur</span><span class="case-ann case-ann-mob" data-i18n="ann_mobile">Mobile</span>
-            </a>
-            <div class="case-body">
-              <p class="case-kicker"><span data-i18n="seve_kicker">Cabinet de santé · Namur</span></p>
-              <h3 class="case-title">Sè<em>ve</em></h3>
-              <p class="case-brief" data-i18n="seve_brief">Rassurer, expliquer chaque soin et prendre rendez-vous avec le bon praticien, pour tout le monde.</p>
-              <ul class="case-points">
-                <li data-i18n="seve_p1">Prise de rendez-vous accessible en 5 étapes : horaires des praticiens, jours fériés belges, focus géré à chaque étape</li>
-                <li data-i18n="seve_p2">Contenu en Markdown validé par un schéma : un texte alternatif oublié fait échouer le build</li>
-                <li data-i18n="seve_p3">Recherche plein texte sans serveur et réglages de lecture (taille, espacement, animations)</li>
-              </ul>
-              <div class="case-scores" role="group" aria-label="Scores Lighthouse sur ordinateur" data-i18n-attr="aria-label:aria_scores">
-                <div class="score"><strong>100</strong><span data-i18n="score_perf">Performance</span></div>
-                <div class="score"><strong>100</strong><span data-i18n="score_a11y">Accessibilité</span></div>
-                <div class="score"><strong>100</strong><span data-i18n="score_bp">Bonnes pratiques</span></div>
-                <div class="score"><strong>100</strong><span>SEO</span></div>
-              </div>
-              <p class="case-quality"><span data-i18n="quality_label">Point fort</span><strong data-i18n="seve_quality">Accessibilité WCAG 2.2 AA : parcours complet au lecteur d'écran, 0 erreur axe sur les 21 pages</strong></p>
-              <div class="case-tags"><span>Astro</span><span>Content collections</span><span>Pagefind</span><span>GitHub Actions</span></div>
-              <div class="case-actions">
-                <a class="case-visit" href="https://pidgey23.github.io/Seve/" target="_blank" rel="noopener">
-                  <span data-i18n="visit_site">Visiter le site</span>
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
-                </a>
-                <a class="case-code" href="https://github.com/Pidgey23/Seve" target="_blank" rel="noopener" aria-label="Code source de Sève sur GitHub" data-i18n-attr="aria-label:aria_code_seve">
-                  <span data-i18n="see_code">Voir le code</span>
-                </a>
-                <span class="case-badge" data-i18n="fictive">Client fictif</span>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <section id="parcours" class="section">
-      <div class="container">
-        <header class="section-head reveal">
-          <h2 class="section-title" data-i18n="path_heading">Expériences &amp; <em>formation</em>.</h2>
-        </header>
-
-        <div class="path" data-path>
-          <div class="path-list" role="tablist" aria-orientation="vertical" data-i18n-attr="aria-label:path_list_label" aria-label="Étapes du parcours">
-            <button class="path-item" type="button" role="tab" id="pt-acad" aria-controls="pp-acad" aria-selected="false" tabindex="-1">
-              <span class="pi-year">2026</span>
-              <span class="pi-name">Claude Academy</span>
-              <span class="pi-kind" data-i18n="kind_edu">Formation</span>
-            </button>
-            <button class="path-item active" type="button" role="tab" id="pt-evs" aria-controls="pp-evs" aria-selected="true">
-              <span class="pi-year">2026</span>
-              <span class="pi-name">EVS Broadcast Equipment</span>
-              <span class="pi-kind" data-i18n="kind_exp">Expérience</span>
-            </button>
-            <button class="path-item" type="button" role="tab" id="pt-tf" aria-controls="pp-tf" aria-selected="false" tabindex="-1">
-              <span class="pi-year">2025</span>
-              <span class="pi-name">Technofutur TIC</span>
-              <span class="pi-kind" data-i18n="kind_exp">Expérience</span>
-            </button>
-            <button class="path-item" type="button" role="tab" id="pt-mic" aria-controls="pp-mic" aria-selected="false" tabindex="-1">
-              <span class="pi-year">2025</span>
-              <span class="pi-name" data-i18n="list_mic">Hackathon MIC</span>
-              <span class="pi-kind" data-i18n="kind_exp">Expérience</span>
-            </button>
-            <button class="path-item" type="button" role="tab" id="pt-heph" aria-controls="pp-heph" aria-selected="false" tabindex="-1">
-              <span class="pi-year">2023</span>
-              <span class="pi-name">HEPH Condorcet</span>
-              <span class="pi-kind" data-i18n="kind_edu">Formation</span>
-            </button>
-            <button class="path-item" type="button" role="tab" id="pt-art" aria-controls="pp-art" aria-selected="false" tabindex="-1">
-              <span class="pi-year">2017</span>
-              <span class="pi-name">Athénée Royal de Thuin</span>
-              <span class="pi-kind" data-i18n="kind_edu">Formation</span>
-            </button>
-          </div>
-
-          <div class="path-panel">
-            <article class="pd" role="tabpanel" id="pp-acad" aria-labelledby="pt-acad" tabindex="0">
-              <p class="pd-year" aria-hidden="true">2026</p>
-              <h3>Claude Academy</h3>
-              <p class="pd-role" data-i18n="acad_role">Badges de fin de cours · 2 cours</p>
-              <p class="pd-desc" data-i18n="acad_desc">Deux cours suivis jusqu'au bout : « AI Fluency: Framework and foundations » et « Claude Code 101 ».</p>
-              <dl class="pd-facts">
-                <div><dt data-i18n="col_period">Période</dt><dd data-i18n="acad_period">Nov. 2026</dd></div>
-                <div><dt data-i18n="col_type">Type</dt><dd data-i18n="kind_edu">Formation</dd></div>
-                <div><dt data-i18n="col_key">Point clé</dt><dd data-i18n="acad_key">2 badges obtenus</dd></div>
-              </dl>
-              <ul class="chips"><li class="chip chip-strong">Claude Code</li><li class="chip">AI Fluency</li></ul>
-            </article>
-
-            <article class="pd active" role="tabpanel" id="pp-evs" aria-labelledby="pt-evs" tabindex="0">
-              <p class="pd-year" aria-hidden="true">2026</p>
-              <h3 data-i18n="exp1_title"><a href="https://evs.com/" target="_blank" rel="noopener">EVS Broadcast Equipment</a>, Liège</h3>
-              <p class="pd-role" data-i18n="exp1_role">Stage de développement · 15 semaines</p>
-              <p class="pd-desc" data-i18n="exp1_desc">TFE : implémentation en .NET des protocoles de contrôle des serveurs Next-Gen EVS en remote IP pour la suite IPDirector, au sein d'une équipe Agile Scrum.</p>
-              <dl class="pd-facts">
-                <div><dt data-i18n="col_period">Période</dt><dd>2026</dd></div>
-                <div><dt data-i18n="col_type">Type</dt><dd data-i18n="kind_internship">Stage</dd></div>
-                <div><dt data-i18n="col_key">Point clé</dt><dd data-i18n="key_15w">15 semaines</dd></div>
-              </dl>
-              <ul class="chips"><li class="chip chip-strong">C#</li><li class="chip chip-strong">.NET</li><li class="chip" data-i18n="term_rest_api">API REST</li><li class="chip">WebSocket</li><li class="chip">Entity Framework</li><li class="chip">SQL Server (SSMS)</li><li class="chip">WPF</li><li class="chip">Scrum</li></ul>
-            </article>
-
-            <article class="pd" role="tabpanel" id="pp-tf" aria-labelledby="pt-tf" tabindex="0">
-              <p class="pd-year" aria-hidden="true">2025</p>
-              <h3 data-i18n="exp2_title"><a href="https://technofuturtic.be" target="_blank" rel="noopener">Technofutur TIC</a> · Labo Réseaux</h3>
-              <p class="pd-role" data-i18n="exp2_role">Chef de projet</p>
-              <p class="pd-desc" data-i18n="exp2_desc">Encadrement de 16 étudiants lors de la configuration de pare-feu Check Point, de routeurs et de postes de travail. Certificat Technofutur Labo Réseaux et Check Point.</p>
-              <dl class="pd-facts">
-                <div><dt data-i18n="col_period">Période</dt><dd>2025</dd></div>
-                <div><dt data-i18n="col_type">Type</dt><dd data-i18n="kind_exp">Expérience</dd></div>
-                <div><dt data-i18n="col_key">Point clé</dt><dd data-i18n="pill_students">16 étudiants encadrés</dd></div>
-              </dl>
-              <ul class="chips"><li class="chip chip-strong">Check Point</li><li class="chip" data-i18n="pill_networks">Réseaux</li><li class="chip" data-i18n="term_cert">Certificat</li></ul>
-            </article>
-
-            <article class="pd" role="tabpanel" id="pp-mic" aria-labelledby="pt-mic" tabindex="0">
-              <p class="pd-year" aria-hidden="true">2025</p>
-              <h3 data-i18n="exp3_title">Hackathon <a href="https://www.mic-belgique.be" target="_blank" rel="noopener">MIC</a>, Mons</h3>
-              <p class="pd-role" data-i18n="exp3_role">Travail en équipe</p>
-              <p class="pd-desc" data-i18n="exp3_desc">Méthode Scrum et technologies Microsoft. Livraison d'un prototype fonctionnel en 48 heures.</p>
-              <dl class="pd-facts">
-                <div><dt data-i18n="col_period">Période</dt><dd>2025</dd></div>
-                <div><dt data-i18n="col_type">Type</dt><dd>Hackathon</dd></div>
-                <div><dt data-i18n="col_key">Point clé</dt><dd data-i18n="pill_48h">Prototype en 48 heures</dd></div>
-              </dl>
-              <ul class="chips"><li class="chip chip-strong">Scrum</li><li class="chip">Microsoft</li></ul>
-            </article>
-
-            <article class="pd" role="tabpanel" id="pp-heph" aria-labelledby="pt-heph" tabindex="0">
-              <p class="pd-year" aria-hidden="true">2023</p>
-              <h3>HEPH Condorcet</h3>
-              <p class="pd-role" data-i18n="edu1_role">Bachelier en informatique</p>
-              <p class="pd-desc" data-i18n="edu1_desc">Orientation développement d'applications.</p>
-              <dl class="pd-facts">
-                <div><dt data-i18n="col_period">Période</dt><dd>2023 – 2026</dd></div>
-                <div><dt data-i18n="col_type">Type</dt><dd data-i18n="kind_edu">Formation</dd></div>
-                <div><dt data-i18n="col_key">Point clé</dt><dd data-i18n="pill_grad">Diplômé en 2026</dd></div>
-              </dl>
-              <ul class="chips"><li class="chip chip-strong">C#</li><li class="chip">Java</li><li class="chip">SQL</li></ul>
-            </article>
-
-            <article class="pd" role="tabpanel" id="pp-art" aria-labelledby="pt-art" tabindex="0">
-              <p class="pd-year" aria-hidden="true">2017</p>
-              <h3>Athénée Royal de Thuin</h3>
-              <p class="pd-role" data-i18n="edu2_role">Enseignement secondaire</p>
-              <p class="pd-desc" data-i18n="edu2_desc">Option économie de gestion.</p>
-              <dl class="pd-facts">
-                <div><dt data-i18n="col_period">Période</dt><dd>2017 – 2023</dd></div>
-                <div><dt data-i18n="col_type">Type</dt><dd data-i18n="kind_edu">Formation</dd></div>
-                <div><dt data-i18n="col_key">Point clé</dt><dd data-i18n="key_eco">Économie de gestion</dd></div>
-              </dl>
-            </article>
-          </div>
-        </div>
-
-        <div class="interests reveal">
-          <h3 class="interests-title" data-i18n="interests_title">En dehors du code</h3>
-          <ul class="interest-list">
+        <div class="school reveal">
+          <h3 class="sub-title" data-i18n="school_title">Projets scolaires</h3>
+          <ul class="school-list">
             <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="14.5" cy="4.5" r="1.8"/><path d="M6 21l3.5-5.5 3 2.5V22M9.5 15.5 11 9l4 3h3.5M11 9l-3.5 1L6 13"/></svg>
-              <span data-i18n="int1">Course à pied</span>
+              <span class="school-name">EasyShop</span>
+              <span class="school-desc" data-i18n="school1">Commande et retrait en point de collecte, du front à la base de données</span>
+              <span class="school-stack">ASP.NET Core MVC · C# · SQL</span>
+              <a class="school-link" href="https://github.com/Pidgey23/EasyShop" target="_blank" rel="noopener" aria-label="Code source d'EasyShop sur GitHub" data-i18n-attr="aria-label:aria_code_easyshop"><span data-i18n="code">Code</span> ↗</a>
             </li>
             <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c3.2 3.2 3.2 9.6 0 12.8M18.4 5.6c-3.2 3.2-3.2 9.6 0 12.8"/></svg>
-              <span data-i18n="int2">Basket en P3 / P1</span>
+              <span class="school-name" data-i18n="school2_name">Club cycliste</span>
+              <span class="school-desc" data-i18n="school2">Application desktop de gestion d'un club : membres, cotisations et suivi</span>
+              <span class="school-stack">Java · Swing</span>
+              <a class="school-link" href="https://github.com/Pidgey23/PasqueClubVelo" target="_blank" rel="noopener" aria-label="Code source du club cycliste sur GitHub" data-i18n-attr="aria-label:aria_code_club"><span data-i18n="code">Code</span> ↗</a>
             </li>
             <li>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M15.5 12h.01M18 13.5h.01"/></svg>
-              <span data-i18n="int3">League of Legends</span>
-            </li>
-            <li class="interest-dev">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 6l-3 12"/></svg>
-              <span data-i18n="int4">Jeux Roblox développés avec l’IA</span>
+              <span class="school-name" data-i18n="school3_name">Liste de cadeaux</span>
+              <span class="school-desc" data-i18n="school3">Application client-serveur pour créer et partager des listes de cadeaux</span>
+              <span class="school-stack">Java EE · JSP</span>
+              <span class="school-link school-link-off" data-i18n="private">Privé</span>
             </li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="section section-contact">
-      <div class="container">
-        <div class="contact-card reveal">
-          <span class="contact-marks corners" aria-hidden="true"></span>
-          <p class="status-pill contact-status">
-            <span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-            <span class="status-main" data-i18n="status">Disponible immédiatement</span>
-            <span class="status-sep" aria-hidden="true">·</span>
-            <span data-i18n="location_short">Belgique</span>
-          </p>
-          <h2 class="contact-title" data-i18n="contact_heading">Construisons quelque chose de <em>solide</em>.</h2>
-          <p class="lede" data-i18n="contact_text">Je recherche un premier poste de développeur fullstack. N'hésitez pas à me contacter.</p>
+    <!-- Méthode -->
+    <section class="section section-alt" id="methode" aria-labelledby="method-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <h2 class="sec-title" id="method-title" data-i18n="method_title">L'agent produit, je décide.</h2>
+          <p class="sec-intro" data-i18n="method_intro">Je travaille avec Claude Code comme avec un développeur très rapide : il écrit, je fixe le cadre, je relis chaque changement et rien n'arrive en production sans tests.</p>
+        </header>
 
-          <div class="contact-mail">
-            <a href="mailto:pasquejulien3@gmail.com" class="mail-link">pasquejulien3@gmail.com</a>
-            <button type="button" class="copy-btn" data-copy="pasquejulien3@gmail.com">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>
-              <span class="copy-label" data-i18n="copy">Copier</span>
-            </button>
+        <ul class="steps">
+          <li class="step reveal">
+            <h3 data-i18n="m1_t">Cadrer</h3>
+            <p data-i18n="m1_d">Un plan validé avant la première ligne : périmètre, stack, phases et règles d'architecture non négociables, écrits pour l'agent.</p>
+          </li>
+          <li class="step reveal">
+            <h3 data-i18n="m2_t">Déléguer</h3>
+            <p data-i18n="m2_d">L'agent avance phase par phase, sur sa propre branche. Tout écart au plan doit m'être proposé avant d'être appliqué.</p>
+          </li>
+          <li class="step reveal">
+            <h3 data-i18n="m3_t">Relire</h3>
+            <p data-i18n="m3_d">Je relis le code produit comme une pull request : sécurité, lisibilité, respect des conventions. Je corrige ou je fais reprendre.</p>
+          </li>
+          <li class="step reveal">
+            <h3 data-i18n="m4_t">Tester</h3>
+            <p data-i18n="m4_d">Tests unitaires, tests de base de données et vérification dans un vrai navigateur, sur desktop comme sur iPhone.</p>
+          </li>
+          <li class="step reveal">
+            <h3 data-i18n="m5_t">Déployer</h3>
+            <p data-i18n="m5_d">CI GitHub Actions sur chaque projet, une prévisualisation par branche, puis la production sur Cloudflare, Vercel ou GitHub Pages.</p>
+          </li>
+        </ul>
+
+        <div class="certs reveal">
+          <h3 class="sub-title" data-i18n="certs_title">Certifications et formation continue</h3>
+          <ul class="cert-list">
+            <li class="cert">
+              <img class="cert-badge" src="assets/certs/claude-code-in-action.webp" width="710" height="476" alt="Badge de fin de cours Claude Code in action, Claude Academy" data-i18n-attr="alt:alt_badge1" loading="lazy" decoding="async">
+              <div class="cert-body"><span class="cert-name">Claude Code in action</span><span class="cert-meta">Claude Academy · <span data-i18n="dec26">déc. 2026</span></span></div>
+            </li>
+            <li class="cert">
+              <img class="cert-badge" src="assets/certs/claude-code-101.webp" width="706" height="475" alt="Badge de fin de cours Claude Code 101, Claude Academy" data-i18n-attr="alt:alt_badge2" loading="lazy" decoding="async">
+              <div class="cert-body"><span class="cert-name">Claude Code 101</span><span class="cert-meta">Claude Academy · <span data-i18n="nov26">nov. 2026</span></span></div>
+            </li>
+            <li class="cert">
+              <img class="cert-badge" src="assets/certs/ai-fluency.webp" width="701" height="476" alt="Badge de fin de cours AI Fluency: Framework and foundations, Claude Academy" data-i18n-attr="alt:alt_badge3" loading="lazy" decoding="async">
+              <div class="cert-body"><span class="cert-name">AI Fluency: Framework and foundations</span><span class="cert-meta">Claude Academy · <span data-i18n="nov26">nov. 2026</span></span></div>
+            </li>
+            <li class="cert cert-plain">
+              <div class="cert-badge cert-badge-plain" aria-hidden="true"><span>Technofutur TIC</span></div>
+              <div class="cert-body"><span class="cert-name" data-i18n="cert_tf">Labo Réseaux et Check Point</span><span class="cert-meta">Technofutur TIC · 2025</span></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compétences -->
+    <section class="section" id="competences" aria-labelledby="skills-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <h2 class="sec-title" id="skills-title" data-i18n="skills_title">Du prompt à la production.</h2>
+        </header>
+
+        <dl class="skills">
+          <div class="skill reveal">
+            <dt data-i18n="sk_ai">IA et agentique</dt>
+            <dd><ul class="tags tags-lg"><li>Claude Code</li><li data-i18n="sk_ai1">Workflows agentiques</li><li data-i18n="sk_ai2">Revue de code</li><li>Prompting</li></ul></dd>
           </div>
+          <div class="skill reveal">
+            <dt data-i18n="sk_front">Front-end et PWA</dt>
+            <dd><ul class="tags tags-lg"><li>React</li><li>TypeScript</li><li>Tailwind</li><li>Vite</li><li>Astro</li><li data-i18n="sk_pwa">PWA hors ligne</li><li>WCAG</li></ul></dd>
+          </div>
+          <div class="skill reveal">
+            <dt data-i18n="sk_back">Back-end et données</dt>
+            <dd><ul class="tags tags-lg"><li>C# / .NET</li><li>ASP.NET Core</li><li>Java</li><li>Supabase</li><li>PostgreSQL</li><li>SQL Server</li><li data-i18n="sk_rest">API REST</li><li>WebSocket</li></ul></dd>
+          </div>
+          <div class="skill reveal">
+            <dt data-i18n="sk_ops">DevOps et qualité</dt>
+            <dd><ul class="tags tags-lg"><li>Docker</li><li>GitHub Actions</li><li>Cloudflare</li><li>Vercel</li><li>Git</li><li>Vitest</li><li>pgTAP</li></ul></dd>
+          </div>
+          <div class="skill reveal">
+            <dt data-i18n="sk_method">Méthodes</dt>
+            <dd><ul class="tags tags-lg"><li>Scrum</li><li>Jira</li><li>Confluence</li></ul></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
 
-          <div class="contact-links">
-            <a href="https://github.com/Pidgey23" target="_blank" rel="noopener" class="social magnetic">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-              GitHub
-            </a>
-            <a href="https://www.linkedin.com/in/julien-pasque-bb8b5b320/" target="_blank" rel="noopener" class="social magnetic">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6Z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-              LinkedIn
-            </a>
-            <a href="FR-PASQUE-JULIEN-CV.pdf" class="social magnetic cv-link" download>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Z"/><path d="M14 3v6h6M12 12v6M9 15l3 3 3-3"/></svg>
-              <span data-i18n="cv_short">CV (PDF)</span>
-            </a>
+    <!-- Parcours -->
+    <section class="section section-alt" id="parcours" aria-labelledby="path-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <h2 class="sec-title" id="path-title" data-i18n="path_title">Expérience et formation.</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="tl reveal">
+            <p class="tl-date" data-i18n="evs_date">Fév. – mai 2026</p>
+            <div class="tl-main">
+              <h3 class="tl-title" data-i18n="evs_title">Stagiaire développeur .NET</h3>
+              <p class="tl-place"><a href="https://evs.com/" target="_blank" rel="noopener">EVS Broadcast Equipment</a>, Liège · <span data-i18n="weeks15">15 semaines</span></p>
+              <ul class="points">
+                <li data-i18n="evs_p1">Contrôle à distance d'un nouveau serveur intégré à la suite IPDirector</li>
+                <li data-i18n="evs_p2">API REST et WebSocket de pilotage et de suivi, en Scrum du POC à l'intégration</li>
+              </ul>
+            </div>
+            <ul class="tags tl-tags"><li>C#</li><li>.NET</li><li>WPF</li><li>Entity Framework</li><li>SQL Server</li><li>Jira</li><li>Bitbucket</li></ul>
+          </li>
+          <li class="tl reveal">
+            <p class="tl-date" data-i18n="temp_date">Depuis oct. 2026</p>
+            <div class="tl-main">
+              <h3 class="tl-title" data-i18n="temp_title">Missions intérim</h3>
+              <p class="tl-place" data-i18n="temp_place">En parallèle de ma recherche d'emploi</p>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <p class="tl-date">2025</p>
+            <div class="tl-main">
+              <h3 class="tl-title" data-i18n="lead_title">Chef de projet</h3>
+              <p class="tl-place"><a href="https://technofuturtic.be" target="_blank" rel="noopener">Technofutur TIC</a> · <span data-i18n="lead_place">16 étudiants encadrés sur un labo réseaux et Check Point</span></p>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <p class="tl-date">2025</p>
+            <div class="tl-main">
+              <h3 class="tl-title">Hackathon MIC</h3>
+              <p class="tl-place" data-i18n="mic_place">Mons · prototype livré en 48 h, en Scrum</p>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <p class="tl-date">2023 – 2026</p>
+            <div class="tl-main">
+              <h3 class="tl-title" data-i18n="heph_title">Bachelier en informatique</h3>
+              <p class="tl-place" data-i18n="heph_place">Développement d'applications · HEPH Condorcet</p>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <p class="tl-date">2017 – 2023</p>
+            <div class="tl-main">
+              <h3 class="tl-title" data-i18n="art_title">Secondaire, économie de gestion</h3>
+              <p class="tl-place">Athénée Royal de Thuin</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="extras reveal">
+          <div class="extra">
+            <h3 class="sub-title" data-i18n="langs_title">Langues</h3>
+            <p><span data-i18n="lang_fr">Français</span> <span class="muted" data-i18n="native">natif</span></p>
+            <p><span data-i18n="lang_en">Anglais</span> <span class="muted">B2</span></p>
+          </div>
+          <div class="extra">
+            <h3 class="sub-title" data-i18n="strengths_title">Atouts</h3>
+            <p data-i18n="strengths">Autonomie · Esprit d'équipe · Veille</p>
+          </div>
+          <div class="extra">
+            <h3 class="sub-title" data-i18n="interests_title">Intérêts</h3>
+            <p data-i18n="interests">Course · Basket · Échecs · Jeux vidéo</p>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 class="contact-title reveal" id="contact-title" data-i18n="contact_title">Construisons la suite ensemble.</h2>
+        <p class="contact-text reveal" data-i18n="contact_text">Je cherche un premier poste de développeur full stack en Belgique. Disponible immédiatement.</p>
+
+        <div class="contact-mail reveal">
+          <a href="mailto:pasquejulien3@gmail.com" class="mail">pasquejulien3@gmail.com</a>
+          <button type="button" class="btn btn-line copy-btn" data-copy="pasquejulien3@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>
+            <span data-i18n="copy">Copier</span>
+          </button>
+        </div>
+
+        <ul class="contact-links reveal">
+          <li><a href="https://www.linkedin.com/in/julien-pasque-bb8b5b320/" target="_blank" rel="noopener"><span>LinkedIn</span><span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/Pidgey23" target="_blank" rel="noopener"><span>GitHub</span><span aria-hidden="true">↗</span></a></li>
+          <li><a href="FR-PASQUE-JULIEN-CV.pdf" class="cv-link" download><span data-i18n="cv_pdf">CV en PDF</span><span aria-hidden="true">↓</span></a></li>
+        </ul>
       </div>
     </section>
 
   </main>
 
   <footer class="footer">
-    <div class="container">
-      <dl class="footer-block corners">
-        <div><dt data-i18n="ft_author">Auteur</dt><dd>© <span id="year"></span> Julien Pasque</dd></div>
-        <div><dt data-i18n="ft_place">Lieu</dt><dd data-i18n="location_short">Belgique</dd></div>
-        <div><dt data-i18n="ft_build">Réalisation</dt><dd class="footer-note" data-i18n="footer_note">Site statique · HTML, CSS &amp; JavaScript · GitHub Pages</dd></div>
-        <div><dt>Navigation</dt><dd><a href="#top" class="to-top" data-i18n="to_top">Haut de page ↑</a></dd></div>
-      </dl>
+    <div class="wrap footer-in">
+      <p>Julien Pasque · <span id="year"></span></p>
+      <p data-i18n="footer_note">Site statique · HTML, CSS et JavaScript</p>
+      <a href="#top" data-i18n="to_top">Haut de page ↑</a>
     </div>
   </footer>
 
   <div class="toast" role="status" aria-live="polite"></div>
-  <div class="cursor-badge" aria-hidden="true"><span data-i18n="cursor_visit">Visiter</span> ↗</div>
+  <div class="grain" aria-hidden="true"></div>
 
   <script src="script.js"></script>
-  <script type="module" src="hero-server.js"></script>
-  <script type="module" src="projects-3d.js"></script>
 </body>
 </html>
