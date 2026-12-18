@@ -15,7 +15,6 @@ const translations = {
     aria_nav_mobile: 'Mobile navigation',
     aria_lang: 'Language',
     aria_theme: 'Toggle theme',
-    aria_facts: 'At a glance',
     menu_open: 'Menu',
     menu_close: 'Close',
     nav_projects: 'Projects',
@@ -29,10 +28,6 @@ const translations = {
     pitch: 'Application development graduate (2026). I design and ship full web applications with AI agents: I scope the work, review the generated code, test and deploy.',
     cta_projects: 'See the projects',
     cta_cv: 'Download my CV',
-    fact_evs: '15-week .NET internship',
-    fact_pwa: 'Live and used every day',
-    fact_ci: 'Automated tests and deployment on every project',
-    fact_cert: 'Three certifications earned',
 
     projects_title: 'Apps people actually use.',
     projects_intro: 'Two PWAs in daily use, three showcase websites and two published games. Each time, the agent writes the code and I stay in charge of scope, review and quality.',
@@ -280,21 +275,18 @@ document.querySelectorAll('[data-copy]').forEach(btn => {
 });
 
 /* ---------- Nom du hero ajusté à la largeur de l'écran ---------- */
-const fitTitle = document.querySelector('[data-fit]');
+// « Pasque. » occupe environ 54 % de la largeur sur grand écran, 82 % sur mobile.
+const heroStage = document.querySelector('[data-hero]');
+const heroNames = [...document.querySelectorAll('[data-hero-name]')];
+const heroRef = document.querySelector('[data-hero-ref] .line-in');
 function fitHeroTitle() {
-  if (!fitTitle) return;
-  const parent = getComputedStyle(fitTitle.parentElement);
-  const available = fitTitle.parentElement.clientWidth - parseFloat(parent.paddingLeft) - parseFloat(parent.paddingRight);
-  const lines = [...fitTitle.querySelectorAll('.line-in')];
-  fitTitle.style.fontSize = '100px';
-  const oneLine = getComputedStyle(fitTitle.querySelector('.line')).display !== 'block';
-  fitTitle.style.width = 'max-content';
-  const width = oneLine
-    ? fitTitle.getBoundingClientRect().width
-    : Math.max(...lines.map(l => l.getBoundingClientRect().width));
-  fitTitle.style.width = '';
-  // Petite marge pour l'approche négative du dernier caractère
-  fitTitle.style.fontSize = `${Math.floor((available / width) * 100 * 0.995)}px`;
+  if (!heroStage || !heroRef) return;
+  const cs = getComputedStyle(heroStage);
+  const available = heroStage.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  const share = window.innerWidth < 900 ? 0.82 : 0.54;
+  heroNames.forEach(n => { n.style.fontSize = '100px'; });
+  const size = Math.floor((available * share / heroRef.getBoundingClientRect().width) * 100);
+  heroNames.forEach(n => { n.style.fontSize = `${size}px`; });
 }
 let fitFrame;
 window.addEventListener('resize', () => {
