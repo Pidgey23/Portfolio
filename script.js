@@ -30,7 +30,7 @@ const translations = {
     cta_cv: 'Download my CV',
 
     projects_title: 'Apps people actually use.',
-    projects_intro: 'Two PWAs in daily use, three showcase websites and two published games. Each time, the agent writes the code and I stay in charge of scope, review and quality.',
+    projects_intro: 'Two PWAs in daily use, three showcase websites and two published games. The agent writes the code and I stay in charge of scope, review and quality.',
     wip: 'In development',
     daily: 'Daily use',
     alt_visualise: 'Visualise Status screen: avatar, level, XP bar and a radar of the five stats',
@@ -39,7 +39,7 @@ const translations = {
 
     vis_kicker: 'Fitness RPG · PWA',
     vis_lede: 'An RPG where you are the hero: your character’s stats grow with your real gym, cycling, swimming and running sessions.',
-    vis_p1: 'The server is the source of truth: XP, levels and quests are computed only by Edge Functions, the client is read-only',
+    vis_p1: 'The server handles it: XP, levels and quests are computed only by Edge Functions, the client is read-only',
     vis_p2: 'Offline mode (Workbox, IndexedDB) and Web Push notifications',
     vis_p3: 'Supabase: Postgres with RLS, Auth, Edge Functions and pg_cron scheduled jobs',
     vis_p4: 'Local Supabase in Docker, 60 pgTAP tests, Vitest and GitHub Actions CI',
